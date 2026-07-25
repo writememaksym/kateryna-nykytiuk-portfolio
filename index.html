@@ -1,0 +1,1984 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kate Nykytiuk — Illustrator</title>
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <meta name="description" content="Kate Nykytiuk is a freelance illustrator working across editorial, branding, and exhibition — based in Ukraine.">
+
+  <!-- Mark JS as ready immediately so reveal hidden states only apply when JS will run -->
+  <script>
+    document.documentElement.classList.add('js-ready');
+    document.documentElement.classList.toggle('is-home', !location.hash.startsWith('#project/'));
+  </script>
+
+  <!-- Fonts: Satoshi (variable, local — see @font-face in tokens.css) -->
+  <link rel="preload" href="assets/fonts/Satoshi-Variable.woff2" as="font" type="font/woff2" crossorigin>
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/project-page.css">
+
+  <style>
+    .project-cursor {
+      position: fixed;
+      pointer-events: none;
+      z-index: 999;
+      transform: translate(-50%, -50%);
+      opacity: 0;
+      transition: opacity 0.3s ease;
+    }
+    .project-cursor.active { opacity: 1; }
+    .project-cursor img {
+      width: 280px;
+      height: 200px;
+      object-fit: cover;
+    }
+    .page-view { display: block; }
+    .page-view[hidden] { display: none; }
+  </style>
+</head>
+<body>
+
+  <!-- ===================== HEADER ===================== -->
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#" class="header__logo" data-home>
+        Kate Nykytiuk
+      </a>
+
+      <nav class="nav__center" aria-label="Primary">
+        <a href="#" class="nav__link nav__link--active" data-home>Works</a>
+        <a href="#project/handdraw" class="nav__link" data-project="handdraw">Sketchbook</a>
+      </nav>
+
+      <nav class="nav">
+        <button class="nav__cta" data-contact-open>Contact</button>
+
+        <button class="nav__toggle" aria-label="Menu" aria-expanded="false">
+          <span></span><span></span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+
+  <!-- ============================================================
+       MAIN PAGE
+       ============================================================ -->
+  <div id="page-main" class="page-view">
+
+    <!-- ===================== HERO ===================== -->
+    <section class="hero">
+      <div class="hero__inner">
+        <h2 class="hero__name reveal"><span class="hero__name-text">Kate Nykytiuk</span></h2>
+        <figure class="hero__image reveal-image">
+          <img src="assets/hero-photo.jpg" alt="Kateryna at her studio desk, drawing with colored pencils">
+        </figure>
+        <h1 class="hero__title reveal">
+          Independent graphic designer and illustrator from Kyiv, crafting thoughtful visual stories.
+        </h1>
+        <p class="hero__socials reveal">Things I&rsquo;ve made</p>
+        <p class="hero__years reveal">2022&ndash;2026</p>
+      </div>
+    </section>
+
+
+    <!-- ===================== FEATURED WORK ===================== -->
+    <section id="work" class="ed-showcase">
+
+      <div class="container">
+        <div class="ed-showcase__grid">
+
+          <article class="ed-case reveal" data-project="la-farine" data-hover-images='["projects/laFARINE/2.png","projects/laFARINE/3.png","projects/laFARINE/5.png","projects/laFARINE/10.png","projects/laFARINE/12.png","projects/laFARINE/15.png","projects/laFARINE/18.png","projects/laFARINE/22.png"]'>
+            <div class="ed-case__media reveal-image">
+              <div class="placeholder"></div>
+              <img class="ed-case__cover" src="Covers_new/la farine bakery.png" alt="La farine bakery" loading="lazy" decoding="async">
+            </div>
+            <div class="ed-case__info">
+              <h2 class="ed-case__title">La farine bakery</h2>
+              <p class="ed-case__desc">Logo, brand identity, packaging</p>
+            </div>
+          </article>
+
+          <article class="ed-case reveal" data-project="bafood" data-hover-images='["projects/bafood/9.png","projects/bafood/14.png","projects/bafood/15.png","projects/bafood/29.png","projects/bafood/17.png","projects/bafood/16.png","projects/bafood/18.1.png","projects/bafood/18.2.png"]'>
+            <div class="ed-case__media reveal-image">
+              <div class="placeholder"></div>
+              <img class="ed-case__cover" src="Covers_new/bafood.png" alt="Ba food" loading="lazy" decoding="async">
+            </div>
+            <div class="ed-case__info">
+              <h2 class="ed-case__title">Ba food</h2>
+              <p class="ed-case__desc">Brand identity, packaging, graphic design</p>
+            </div>
+          </article>
+
+          <article class="ed-case reveal" data-project="dovidka" data-hover-images='["projects/dovidka/2.png","projects/dovidka/5.2.png","projects/dovidka/21.2.png","projects/dovidka/15.3.png","projects/dovidka/16.png","projects/dovidka/17.2.png","projects/dovidka/18.png","projects/dovidka/5.1.png"]'>
+            <div class="ed-case__media reveal-image">
+              <div class="placeholder"></div>
+              <img class="ed-case__cover" src="Covers_new/dovidka.info.png" alt="Dovidka info" loading="lazy" decoding="async">
+            </div>
+            <div class="ed-case__info">
+              <h2 class="ed-case__title">Dovidka info</h2>
+              <p class="ed-case__desc">Illustration, graphic design, motion</p>
+            </div>
+          </article>
+
+          <article class="ed-case reveal" data-project="magic-clay" data-hover-images='["projects/magic clay_1/hover/2.png","projects/magic clay_1/hover/8.png","projects/magic clay_1/hover/18.png","projects/magic clay_1/hover/24.1.png","projects/magic clay_1/hover/29.png","projects/magic clay_1/hover/36.png","projects/magic clay_1/hover/42.png","projects/magic clay_1/hover/45.png"]'>
+            <div class="ed-case__media reveal-image">
+              <div class="placeholder"></div>
+              <img class="ed-case__cover" src="Covers_new/magic clay.png" alt="Magic clay" loading="lazy" decoding="async">
+            </div>
+            <div class="ed-case__info">
+              <h2 class="ed-case__title">Magic clay</h2>
+              <p class="ed-case__desc">Packaging, illustration, graphic design</p>
+            </div>
+          </article>
+
+          <article class="ed-case reveal" data-project="origami" data-hover-images='["projects/origami/hover/9.png","projects/origami/hover/2.png","projects/origami/hover/3.png","projects/origami/hover/1.png","projects/origami/hover/5.png","projects/origami/hover/6.png","projects/origami/hover/7.png","projects/origami/hover/8.png"]'>
+            <div class="ed-case__media reveal-image">
+              <div class="placeholder"></div>
+              <img class="ed-case__cover" src="Covers_new/origami.png" alt="Origami" loading="lazy" decoding="async">
+            </div>
+            <div class="ed-case__info">
+              <h2 class="ed-case__title">Origami</h2>
+              <p class="ed-case__desc">Web illustration, icon set, graphic design</p>
+            </div>
+          </article>
+
+          <article class="ed-case reveal" data-project="nda" data-hover-images='["projects/Web 3/hover/7.png","projects/Web 3/hover/16.png","projects/Web 3/hover/23.png","projects/Web 3/hover/31.png","projects/Web 3/hover/3.1.png","projects/Web 3/hover/12.1.png","projects/Web 3/hover/18.1.png","projects/Web 3/hover/28.1.png"]'>
+            <div class="ed-case__media reveal-image">
+              <div class="placeholder"></div>
+              <img class="ed-case__cover" src="Covers_new/Web 3.png" alt="Web 3 project" loading="lazy" decoding="async">
+            </div>
+            <div class="ed-case__info">
+              <h2 class="ed-case__title">Web 3 project</h2>
+              <p class="ed-case__desc">Illustration, animation, social media</p>
+            </div>
+          </article>
+
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== STATEMENT ===================== -->
+    <section class="ed-statement" hidden>
+      <div class="container">
+        <div class="ed-statement__grid">
+          <p class="ed-statement__text">I create thoughtful visual narratives and authentic identities. By blending structured design with traditional illustration, I build visual worlds that are clear in purpose and rich in character.</p>
+          <figure class="ed-statement__photo">
+            <img src="assets/statement-photo.jpg" alt="Kateryna drawing at her desk, with her cat">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer__divider"></div>
+        <div class="footer__grid">
+          <span class="footer__copy">Kate Nykytiuk &copy;</span>
+          <div class="footer__col footer__col--assets">
+            <span class="footer__label">Assets</span>
+            <div class="footer__list">
+              <!-- TODO: swap in the real resume link once provided -->
+              <a href="#" class="footer__link nav__link">Resume</a>
+            </div>
+          </div>
+          <div class="footer__col footer__col--hello">
+            <span class="footer__label">Say hello</span>
+            <div class="footer__list">
+              <a href="mailto:katya.nikityuk@gmail.com" class="footer__link nav__link">Email</a>
+              <a href="https://t.me/katyanikityuk" target="_blank" rel="noopener" class="footer__link nav__link">Telegram</a>
+              <a href="https://www.instagram.com/kaniko.illustration/" target="_blank" rel="noopener" class="footer__link nav__link">Instagram</a>
+              <a href="https://www.linkedin.com/in/katya-nikityuk-97291622a/" target="_blank" rel="noopener" class="footer__link nav__link">LinkedIn</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+  </div><!-- /page-main -->
+
+
+  <!-- ============================================================
+       PROJECT PAGES
+       ============================================================ -->
+
+  <!-- ===== PROJECT: Dovidka Info ===== -->
+  <div id="project-dovidka" class="page-view" hidden>
+    <section class="proj-hero">
+      <div class="container">
+        <div class="proj-hero__body proj-hero__body--case">
+          <h1 class="proj-hero__title">Dovidka info</h1>
+
+          <div class="proj-hero__aside">
+            <div class="proj-hero__meta">
+              <div class="proj-hero__meta-col">
+                <span class="proj-hero__meta-label">Industry</span>
+                <p>Safety platform</p>
+              </div>
+              <div class="proj-hero__meta-col">
+                <span class="proj-hero__meta-label">Services</span>
+                <p>Illustration, Graphic design, Sticker design</p>
+              </div>
+            </div>
+
+            <p class="proj-hero__lead">A Ukrainian state portal providing practical safety guides for citizens during wartime. The goal was to turn complex, critical information into clear and accessible visual stories. I created storyboards and illustrations for short animated videos, working closely with a motion designer to bring them to life. Beyond animation, I designed various print materials, merch, packaging, and social media graphics. The result is a cohesive visual system that effectively delivers vital safety messages to a broad audience.</p>
+          </div>
+        </div>
+
+        <div class="proj-hero__cover">
+          <img src="projects/dovidka/1.png" alt="Dovidka info — cover">
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 2 — full-width ===== -->
+    <section class="proj-body">
+      <div class="container">
+        <div class="proj-mosaic">
+          <div class="proj-mosaic__item proj-mosaic__item--12">
+            <img loading="lazy" decoding="async" src="projects/dovidka/2.png" alt="Dovidka info">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 3.1–3.9 — drag slider ===== -->
+    <section class="proj-body">
+      <div class="proj-hscroll proj-hscroll--drag proj-hscroll--uniform">
+        <div class="proj-hscroll__track">
+          <div class="proj-hscroll__slide"><img loading="lazy" decoding="async" src="projects/dovidka/3.1.png" alt="Dovidka info"></div>
+          <div class="proj-hscroll__slide"><img loading="lazy" decoding="async" src="projects/dovidka/3.2.png" alt="Dovidka info"></div>
+          <div class="proj-hscroll__slide"><img loading="lazy" decoding="async" src="projects/dovidka/3.3.png" alt="Dovidka info"></div>
+          <div class="proj-hscroll__slide"><img loading="lazy" decoding="async" src="projects/dovidka/3.4.png" alt="Dovidka info"></div>
+          <div class="proj-hscroll__slide"><img loading="lazy" decoding="async" src="projects/dovidka/3.5.png" alt="Dovidka info"></div>
+          <div class="proj-hscroll__slide"><img loading="lazy" decoding="async" src="projects/dovidka/3.6.png" alt="Dovidka info"></div>
+          <div class="proj-hscroll__slide"><img loading="lazy" decoding="async" src="projects/dovidka/3.7.png" alt="Dovidka info"></div>
+          <div class="proj-hscroll__slide"><img loading="lazy" decoding="async" src="projects/dovidka/3.8.png" alt="Dovidka info"></div>
+          <div class="proj-hscroll__slide"><img loading="lazy" decoding="async" src="projects/dovidka/3.9.png" alt="Dovidka info"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 4 — full-width ===== -->
+    <section class="proj-body">
+      <div class="container">
+        <div class="proj-mosaic">
+          <div class="proj-mosaic__item proj-mosaic__item--12">
+            <img loading="lazy" decoding="async" src="projects/dovidka/4.png" alt="Dovidka info">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 5.1–5.11 — drag slider ===== -->
+    <section class="proj-body">
+      <div class="proj-hscroll proj-hscroll--drag proj-hscroll--uniform">
+        <div class="proj-hscroll__track">
+          <div class="proj-hscroll__slide"><img loading="lazy" decoding="async" src="projects/dovidka/5.1.png" alt="Dovidka info"></div>
+          <div class="proj-hscroll__slide"><img loading="lazy" decoding="async" src="projects/dovidka/5.2.png" alt="Dovidka info"></div>
+          <div class="proj-hscroll__slide"><img loading="lazy" decoding="async" src="projects/dovidka/5.3.png" alt="Dovidka info"></div>
+          <div class="proj-hscroll__slide"><img loading="lazy" decoding="async" src="projects/dovidka/5.4.png" alt="Dovidka info"></div>
+          <div class="proj-hscroll__slide"><img loading="lazy" decoding="async" src="projects/dovidka/5.5.png" alt="Dovidka info"></div>
+          <div class="proj-hscroll__slide"><img loading="lazy" decoding="async" src="projects/dovidka/5.6.png" alt="Dovidka info"></div>
+          <div class="proj-hscroll__slide"><img loading="lazy" decoding="async" src="projects/dovidka/5.7.png" alt="Dovidka info"></div>
+          <div class="proj-hscroll__slide"><img loading="lazy" decoding="async" src="projects/dovidka/5.8.png" alt="Dovidka info"></div>
+          <div class="proj-hscroll__slide"><img loading="lazy" decoding="async" src="projects/dovidka/5.9.png" alt="Dovidka info"></div>
+          <div class="proj-hscroll__slide"><img loading="lazy" decoding="async" src="projects/dovidka/5.10.png" alt="Dovidka info"></div>
+          <div class="proj-hscroll__slide"><img loading="lazy" decoding="async" src="projects/dovidka/5.11.png" alt="Dovidka info"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 6 + 7 — pair ===== -->
+    <section class="proj-body">
+      <div class="container">
+        <div class="proj-image-pair">
+          <div class="proj-image-pair__item"><img loading="lazy" decoding="async" src="projects/dovidka/6.png" alt="Dovidka info"></div>
+          <div class="proj-image-pair__item"><img loading="lazy" decoding="async" src="projects/dovidka/7.png" alt="Dovidka info"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 8.1–8.5 — drag slider ===== -->
+    <section class="proj-body">
+      <div class="proj-hscroll proj-hscroll--drag proj-hscroll--uniform">
+        <div class="proj-hscroll__track">
+          <div class="proj-hscroll__slide"><img loading="lazy" decoding="async" src="projects/dovidka/8.1.png" alt="Dovidka info"></div>
+          <div class="proj-hscroll__slide"><img loading="lazy" decoding="async" src="projects/dovidka/8.2.png" alt="Dovidka info"></div>
+          <div class="proj-hscroll__slide"><img loading="lazy" decoding="async" src="projects/dovidka/8.3.png" alt="Dovidka info"></div>
+          <div class="proj-hscroll__slide"><img loading="lazy" decoding="async" src="projects/dovidka/8.4.png" alt="Dovidka info"></div>
+          <div class="proj-hscroll__slide"><img loading="lazy" decoding="async" src="projects/dovidka/8.5.png" alt="Dovidka info"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 9 + 10 — pair ===== -->
+    <section class="proj-body">
+      <div class="container">
+        <div class="proj-image-pair">
+          <div class="proj-image-pair__item"><img loading="lazy" decoding="async" src="projects/dovidka/9.png" alt="Dovidka info"></div>
+          <div class="proj-image-pair__item"><img loading="lazy" decoding="async" src="projects/dovidka/10.png" alt="Dovidka info"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 11 + 12 — pair ===== -->
+    <section class="proj-body">
+      <div class="container">
+        <div class="proj-image-pair">
+          <div class="proj-image-pair__item"><img loading="lazy" decoding="async" src="projects/dovidka/11.png" alt="Dovidka info"></div>
+          <div class="proj-image-pair__item"><img loading="lazy" decoding="async" src="projects/dovidka/12.png" alt="Dovidka info"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 13.1–13.3 + 14.1–14.3 — gif pair ===== -->
+    <section class="proj-body">
+      <div class="container">
+        <div class="proj-image-pair">
+          <div class="proj-image-pair__item">
+            <div class="proj-imgcycle" data-imgcycle='["projects/dovidka/13.1.png","projects/dovidka/13.2.png","projects/dovidka/13.3.png"]' data-imgcycle-step="600">
+              <img loading="lazy" decoding="async" src="projects/dovidka/13.1.png" alt="Dovidka info">
+            </div>
+          </div>
+          <div class="proj-image-pair__item">
+            <div class="proj-imgcycle" data-imgcycle='["projects/dovidka/14.1.png","projects/dovidka/14.2.png","projects/dovidka/14.3.png"]' data-imgcycle-step="600">
+              <img loading="lazy" decoding="async" src="projects/dovidka/14.1.png" alt="Dovidka info">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 15.1–15.9 — single gif ===== -->
+    <section class="proj-body">
+      <div class="container">
+        <div class="proj-mosaic">
+          <div class="proj-mosaic__item proj-mosaic__item--12 proj-imgcycle" data-imgcycle='["projects/dovidka/15.1.png","projects/dovidka/15.2.png","projects/dovidka/15.3.png","projects/dovidka/15.4.png","projects/dovidka/15.5.png","projects/dovidka/15.6.png","projects/dovidka/15.7.png","projects/dovidka/15.8.png","projects/dovidka/15.9.png"]' data-imgcycle-step="600">
+            <img loading="lazy" decoding="async" src="projects/dovidka/15.1.png" alt="Dovidka info">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 16 — full-width ===== -->
+    <section class="proj-body">
+      <div class="container">
+        <div class="proj-mosaic">
+          <div class="proj-mosaic__item proj-mosaic__item--12">
+            <img loading="lazy" decoding="async" src="projects/dovidka/16.png" alt="Dovidka info">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 17.1–17.4 — drag slider ===== -->
+    <section class="proj-body">
+      <div class="proj-hscroll proj-hscroll--drag proj-hscroll--uniform">
+        <div class="proj-hscroll__track">
+          <div class="proj-hscroll__slide"><img loading="lazy" decoding="async" src="projects/dovidka/17.1.png" alt="Dovidka info"></div>
+          <div class="proj-hscroll__slide"><img loading="lazy" decoding="async" src="projects/dovidka/17.2.png" alt="Dovidka info"></div>
+          <div class="proj-hscroll__slide"><img loading="lazy" decoding="async" src="projects/dovidka/17.3.png" alt="Dovidka info"></div>
+          <div class="proj-hscroll__slide"><img loading="lazy" decoding="async" src="projects/dovidka/17.4.png" alt="Dovidka info"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 18 — full-width ===== -->
+    <section class="proj-body">
+      <div class="container">
+        <div class="proj-mosaic">
+          <div class="proj-mosaic__item proj-mosaic__item--12">
+            <img loading="lazy" decoding="async" src="projects/dovidka/18.png" alt="Dovidka info">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 19 — full-width ===== -->
+    <section class="proj-body">
+      <div class="container">
+        <div class="proj-mosaic">
+          <div class="proj-mosaic__item proj-mosaic__item--12">
+            <img loading="lazy" decoding="async" src="projects/dovidka/19.png" alt="Dovidka info">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 20.1–20.4 — video reel (click-to-play, with sound) ===== -->
+    <section class="proj-body">
+      <div class="container">
+        <div class="proj-image-pair">
+          <div class="proj-image-pair__item">
+            <video controls preload="metadata" playsinline poster="projects/dovidka/20.1.png">
+              <source src="projects/dovidka/20.1.webm" type="video/webm">
+              <source src="projects/dovidka/20.1.mp4" type="video/mp4">
+            </video>
+          </div>
+          <div class="proj-image-pair__item">
+            <video controls preload="metadata" playsinline poster="projects/dovidka/20.4.png">
+              <source src="projects/dovidka/20.2.webm" type="video/webm">
+              <source src="projects/dovidka/20.2.mp4" type="video/mp4">
+            </video>
+          </div>
+        </div>
+        <div class="proj-image-pair">
+          <div class="proj-image-pair__item">
+            <video controls preload="metadata" playsinline poster="projects/dovidka/20.5.png">
+              <source src="projects/dovidka/20.3.webm" type="video/webm">
+              <source src="projects/dovidka/20.3.mp4" type="video/mp4">
+            </video>
+          </div>
+          <div class="proj-image-pair__item">
+            <video controls preload="metadata" playsinline poster="projects/dovidka/20.2.png">
+              <source src="projects/dovidka/20.4.webm" type="video/webm">
+              <source src="projects/dovidka/20.4.mp4" type="video/mp4">
+            </video>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 22 — full-width ===== -->
+    <section class="proj-body">
+      <div class="container">
+        <div class="proj-mosaic">
+          <div class="proj-mosaic__item proj-mosaic__item--12">
+            <img loading="lazy" decoding="async" src="projects/dovidka/22.png" alt="Dovidka info">
+          </div>
+        </div>
+      </div>
+    </section>
+
+                <section class="proj-other">
+      <div class="container">
+        <div class="proj-other__header">
+          <h2 class="proj-other__heading">Things I&rsquo;ve made</h2>
+          <div class="proj-other__nav">
+            <button class="proj-other__arrow proj-other__arrow--prev" aria-label="Previous">&larr;</button>
+            <button class="proj-other__arrow proj-other__arrow--next" aria-label="Next">&rarr;</button>
+          </div>
+        </div>
+        <div class="proj-other__grid">
+          <article class="ed-case" data-project="nda">
+            <div class="ed-case__media"><div class="placeholder"></div><img class="ed-case__cover" src="Covers_new/Web 3.png" alt="Web 3 project" loading="lazy" decoding="async"></div>
+            <div class="ed-case__info">
+              <h2 class="ed-case__title">Web 3 project</h2>
+              <p class="ed-case__desc">Illustration, animation, social media</p>
+            </div>
+          </article>
+          <article class="ed-case" data-project="la-farine">
+            <div class="ed-case__media"><div class="placeholder"></div><img class="ed-case__cover" src="Covers_new/la farine bakery.png" alt="La farine bakery" loading="lazy" decoding="async"></div>
+            <div class="ed-case__info">
+              <h2 class="ed-case__title">La farine bakery</h2>
+              <p class="ed-case__desc">Logo, brand identity, packaging</p>
+            </div>
+          </article>
+          <article class="ed-case" data-project="origami">
+            <div class="ed-case__media"><div class="placeholder"></div><img class="ed-case__cover" src="Covers_new/origami.png" alt="Origami" loading="lazy" decoding="async"></div>
+            <div class="ed-case__info">
+              <h2 class="ed-case__title">Origami</h2>
+              <p class="ed-case__desc">Web illustration, icon set, graphic design</p>
+            </div>
+          </article>
+          <article class="ed-case" data-project="bafood">
+            <div class="ed-case__media"><div class="placeholder"></div><img class="ed-case__cover" src="Covers_new/bafood.png" alt="Ba food" loading="lazy" decoding="async"></div>
+            <div class="ed-case__info">
+              <h2 class="ed-case__title">Ba food</h2>
+              <p class="ed-case__desc">Brand identity, packaging, graphic design</p>
+            </div>
+          </article>
+                  <article class="ed-case" data-project="magic-clay">
+            <div class="ed-case__media"><div class="placeholder"></div><img class="ed-case__cover" src="Covers_new/magic clay.png" alt="Magic clay" loading="lazy" decoding="async"></div>
+            <div class="ed-case__info">
+              <h2 class="ed-case__title">Magic clay</h2>
+              <p class="ed-case__desc">Packaging, illustration, graphic design</p>
+            </div>
+          </article>
+</div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer__divider"></div>
+        <div class="footer__grid">
+          <span class="footer__copy">Kate Nykytiuk &copy;</span>
+          <div class="footer__col footer__col--assets">
+            <span class="footer__label">Assets</span>
+            <div class="footer__list">
+              <!-- TODO: swap in the real resume link once provided -->
+              <a href="#" class="footer__link nav__link">Resume</a>
+            </div>
+          </div>
+          <div class="footer__col footer__col--hello">
+            <span class="footer__label">Say hello</span>
+            <div class="footer__list">
+              <a href="mailto:katya.nikityuk@gmail.com" class="footer__link nav__link">Email</a>
+              <a href="https://t.me/katyanikityuk" target="_blank" rel="noopener" class="footer__link nav__link">Telegram</a>
+              <a href="https://www.instagram.com/kaniko.illustration/" target="_blank" rel="noopener" class="footer__link nav__link">Instagram</a>
+              <a href="https://www.linkedin.com/in/katya-nikityuk-97291622a/" target="_blank" rel="noopener" class="footer__link nav__link">LinkedIn</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+
+  <!-- ===== PROJECT: NDA ===== -->
+  <div id="project-nda" class="page-view" hidden>
+    <section class="proj-hero">
+      <div class="container">
+        <div class="proj-hero__body proj-hero__body--case">
+          <h1 class="proj-hero__title">Web 3 project</h1>
+
+          <div class="proj-hero__aside">
+            <div class="proj-hero__meta">
+              <div class="proj-hero__meta-col">
+                <span class="proj-hero__meta-label">Industry</span>
+                <p>Blockchain gaming</p>
+              </div>
+              <div class="proj-hero__meta-col">
+                <span class="proj-hero__meta-label">Services</span>
+                <p>Illustration, Animation, Social media design</p>
+              </div>
+            </div>
+
+            <p class="proj-hero__lead">A browser-based crypto mining simulator with play-to-earn mechanics. My role was to keep the game visually fresh and engaging by designing themed miners inspired by holidays, current events, and pop culture. I created vector-based characters and custom room environments, bringing them to life by animating four distinct states for each miner. Beyond the in-game assets, I designed promotional banners and social media ads, ensuring the game&rsquo;s aesthetic stayed cohesive and recognizable across all platforms.</p>
+          </div>
+        </div>
+        <div class="proj-hero__cover">
+          <img src="projects/Web 3/1.png" alt="Web 3 project — cover">
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 2 — full-width ===== -->
+    <section class="proj-body">
+      <div class="container">
+        <div class="proj-mosaic">
+          <div class="proj-mosaic__item proj-mosaic__item--12">
+            <img loading="lazy" decoding="async" src="projects/Web 3/2.png" alt="Web 3 project">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 3 + 4 — pair ===== -->
+    <section class="proj-body">
+      <div class="container">
+        <div class="proj-image-pair">
+          <div class="proj-image-pair__item"><img loading="lazy" decoding="async" src="projects/Web 3/3.png" alt="Web 3 project"></div>
+          <div class="proj-image-pair__item"><img loading="lazy" decoding="async" src="projects/Web 3/4.png" alt="Web 3 project"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 5 + 6 — pair ===== -->
+    <section class="proj-body">
+      <div class="container">
+        <div class="proj-image-pair">
+          <div class="proj-image-pair__item"><img loading="lazy" decoding="async" src="projects/Web 3/5.png" alt="Web 3 project"></div>
+          <div class="proj-image-pair__item"><img loading="lazy" decoding="async" src="projects/Web 3/6.png" alt="Web 3 project"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 7 — full-width ===== -->
+    <section class="proj-body">
+      <div class="container">
+        <div class="proj-mosaic">
+          <div class="proj-mosaic__item proj-mosaic__item--12">
+            <img loading="lazy" decoding="async" src="projects/Web 3/7.png" alt="Web 3 project">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 8.1–8.4 — single gif (miner states) ===== -->
+    <section class="proj-body">
+      <div class="container">
+        <div class="proj-mosaic">
+          <div class="proj-mosaic__item proj-mosaic__item--12 proj-imgcycle" data-imgcycle='["projects/Web 3/8.1.png","projects/Web 3/8.2.png","projects/Web 3/8.3.png","projects/Web 3/8.4.png"]' data-imgcycle-step="350">
+            <img loading="lazy" decoding="async" src="projects/Web 3/8.1.png" alt="Web 3 project">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 9.1–9.4 — single gif (miner states) ===== -->
+    <section class="proj-body">
+      <div class="container">
+        <div class="proj-mosaic">
+          <div class="proj-mosaic__item proj-mosaic__item--12 proj-imgcycle" data-imgcycle='["projects/Web 3/9.1.png","projects/Web 3/9.2.png","projects/Web 3/9.3.png","projects/Web 3/9.4.png"]' data-imgcycle-step="350">
+            <img loading="lazy" decoding="async" src="projects/Web 3/9.1.png" alt="Web 3 project">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 10.1–10.4 — single gif (miner states) ===== -->
+    <section class="proj-body">
+      <div class="container">
+        <div class="proj-mosaic">
+          <div class="proj-mosaic__item proj-mosaic__item--12 proj-imgcycle" data-imgcycle='["projects/Web 3/10.1.png","projects/Web 3/10.2.png","projects/Web 3/10.3.png","projects/Web 3/10.4.png"]' data-imgcycle-step="350">
+            <img loading="lazy" decoding="async" src="projects/Web 3/10.1.png" alt="Web 3 project">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 11 — full-width ===== -->
+    <section class="proj-body">
+      <div class="container">
+        <div class="proj-mosaic">
+          <div class="proj-mosaic__item proj-mosaic__item--12">
+            <img loading="lazy" decoding="async" src="projects/Web 3/11.png" alt="Web 3 project">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 12.1–12.4 + 13.1–13.4 — gif pair (miner states) ===== -->
+    <section class="proj-body">
+      <div class="container">
+        <div class="proj-image-pair">
+          <div class="proj-image-pair__item">
+            <div class="proj-imgcycle" data-imgcycle='["projects/Web 3/12.1.png","projects/Web 3/12.2.png","projects/Web 3/12.3.png","projects/Web 3/12.4.png"]' data-imgcycle-step="350">
+              <img loading="lazy" decoding="async" src="projects/Web 3/12.1.png" alt="Web 3 project">
+            </div>
+          </div>
+          <div class="proj-image-pair__item">
+            <div class="proj-imgcycle" data-imgcycle='["projects/Web 3/13.1.png","projects/Web 3/13.2.png","projects/Web 3/13.3.png","projects/Web 3/13.4.png"]' data-imgcycle-step="350">
+              <img loading="lazy" decoding="async" src="projects/Web 3/13.1.png" alt="Web 3 project">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 14.1–14.4 + 15.1–15.4 — gif pair (miner states) ===== -->
+    <section class="proj-body">
+      <div class="container">
+        <div class="proj-image-pair">
+          <div class="proj-image-pair__item">
+            <div class="proj-imgcycle" data-imgcycle='["projects/Web 3/14.1.png","projects/Web 3/14.2.png","projects/Web 3/14.3.png","projects/Web 3/14.4.png"]' data-imgcycle-step="350">
+              <img loading="lazy" decoding="async" src="projects/Web 3/14.1.png" alt="Web 3 project">
+            </div>
+          </div>
+          <div class="proj-image-pair__item">
+            <div class="proj-imgcycle" data-imgcycle='["projects/Web 3/15.1.png","projects/Web 3/15.2.png","projects/Web 3/15.3.png","projects/Web 3/15.4.png"]' data-imgcycle-step="350">
+              <img loading="lazy" decoding="async" src="projects/Web 3/15.1.png" alt="Web 3 project">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 16 — full-width ===== -->
+    <section class="proj-body">
+      <div class="container">
+        <div class="proj-mosaic">
+          <div class="proj-mosaic__item proj-mosaic__item--12">
+            <img loading="lazy" decoding="async" src="projects/Web 3/16.png" alt="Web 3 project">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 17 — full-width ===== -->
+    <section class="proj-body">
+      <div class="container">
+        <div class="proj-mosaic">
+          <div class="proj-mosaic__item proj-mosaic__item--12">
+            <img loading="lazy" decoding="async" src="projects/Web 3/17.png" alt="Web 3 project">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 18 + 19 — pair ===== -->
+    <section class="proj-body">
+      <div class="container">
+        <div class="proj-image-pair">
+          <div class="proj-image-pair__item"><img loading="lazy" decoding="async" src="projects/Web 3/18.png" alt="Web 3 project"></div>
+          <div class="proj-image-pair__item"><img loading="lazy" decoding="async" src="projects/Web 3/19.1.png" alt="Web 3 project"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 21 + 22 — pair ===== -->
+    <section class="proj-body">
+      <div class="container">
+        <div class="proj-image-pair">
+          <div class="proj-image-pair__item"><img loading="lazy" decoding="async" src="projects/Web 3/21.4.png" alt="Web 3 project"></div>
+          <div class="proj-image-pair__item"><img loading="lazy" decoding="async" src="projects/Web 3/22.png" alt="Web 3 project"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 23 — full-width ===== -->
+    <section class="proj-body">
+      <div class="container">
+        <div class="proj-mosaic">
+          <div class="proj-mosaic__item proj-mosaic__item--12">
+            <img loading="lazy" decoding="async" src="projects/Web 3/23.png" alt="Web 3 project">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 24.1–24.4 — single gif ===== -->
+    <section class="proj-body">
+      <div class="container">
+        <div class="proj-mosaic">
+          <div class="proj-mosaic__item proj-mosaic__item--12 proj-imgcycle" data-imgcycle='["projects/Web 3/24.1.png","projects/Web 3/24.2.png","projects/Web 3/24.3.png","projects/Web 3/24.4.png"]' data-imgcycle-step="350">
+            <img loading="lazy" decoding="async" src="projects/Web 3/24.1.png" alt="Web 3 project">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 25.1–25.4 — single gif ===== -->
+    <section class="proj-body">
+      <div class="container">
+        <div class="proj-mosaic">
+          <div class="proj-mosaic__item proj-mosaic__item--12 proj-imgcycle" data-imgcycle='["projects/Web 3/25.1.png","projects/Web 3/25.2.png","projects/Web 3/25.3.png","projects/Web 3/25.4.png"]' data-imgcycle-step="350">
+            <img loading="lazy" decoding="async" src="projects/Web 3/25.1.png" alt="Web 3 project">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 26.1–26.4 — single gif ===== -->
+    <section class="proj-body">
+      <div class="container">
+        <div class="proj-mosaic">
+          <div class="proj-mosaic__item proj-mosaic__item--12 proj-imgcycle" data-imgcycle='["projects/Web 3/26.1.png","projects/Web 3/26.2.png","projects/Web 3/26.3.png","projects/Web 3/26.4.png"]' data-imgcycle-step="350">
+            <img loading="lazy" decoding="async" src="projects/Web 3/26.1.png" alt="Web 3 project">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 27 — full-width ===== -->
+    <section class="proj-body">
+      <div class="container">
+        <div class="proj-mosaic">
+          <div class="proj-mosaic__item proj-mosaic__item--12">
+            <img loading="lazy" decoding="async" src="projects/Web 3/27.1.png" alt="Web 3 project">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 28 + 29 — pair ===== -->
+    <section class="proj-body">
+      <div class="container">
+        <div class="proj-image-pair">
+          <div class="proj-image-pair__item"><img loading="lazy" decoding="async" src="projects/Web 3/28.2.png" alt="Web 3 project"></div>
+          <div class="proj-image-pair__item"><img loading="lazy" decoding="async" src="projects/Web 3/29.png" alt="Web 3 project"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 30.1–30.4 — single gif ===== -->
+    <section class="proj-body">
+      <div class="container">
+        <div class="proj-mosaic">
+          <div class="proj-mosaic__item proj-mosaic__item--12 proj-imgcycle" data-imgcycle='["projects/Web 3/30.1.png","projects/Web 3/30.2.png","projects/Web 3/30.3.png","projects/Web 3/30.4.png"]' data-imgcycle-step="350">
+            <img loading="lazy" decoding="async" src="projects/Web 3/30.1.png" alt="Web 3 project">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 31 — full-width ===== -->
+    <section class="proj-body">
+      <div class="container">
+        <div class="proj-mosaic">
+          <div class="proj-mosaic__item proj-mosaic__item--12">
+            <img loading="lazy" decoding="async" src="projects/Web 3/31.png" alt="Web 3 project">
+          </div>
+        </div>
+      </div>
+    </section>
+
+                <section class="proj-other">
+      <div class="container">
+        <div class="proj-other__header">
+          <h2 class="proj-other__heading">Things I&rsquo;ve made</h2>
+          <div class="proj-other__nav">
+            <button class="proj-other__arrow proj-other__arrow--prev" aria-label="Previous">&larr;</button>
+            <button class="proj-other__arrow proj-other__arrow--next" aria-label="Next">&rarr;</button>
+          </div>
+        </div>
+        <div class="proj-other__grid">
+          <article class="ed-case" data-project="dovidka">
+            <div class="ed-case__media"><div class="placeholder"></div><img class="ed-case__cover" src="Covers_new/dovidka.info.png" alt="Dovidka info" loading="lazy" decoding="async"></div>
+            <div class="ed-case__info">
+              <h2 class="ed-case__title">Dovidka info</h2>
+              <p class="ed-case__desc">Illustration, graphic design, motion</p>
+            </div>
+          </article>
+          <article class="ed-case" data-project="la-farine">
+            <div class="ed-case__media"><div class="placeholder"></div><img class="ed-case__cover" src="Covers_new/la farine bakery.png" alt="La farine bakery" loading="lazy" decoding="async"></div>
+            <div class="ed-case__info">
+              <h2 class="ed-case__title">La farine bakery</h2>
+              <p class="ed-case__desc">Logo, brand identity, packaging</p>
+            </div>
+          </article>
+          <article class="ed-case" data-project="origami">
+            <div class="ed-case__media"><div class="placeholder"></div><img class="ed-case__cover" src="Covers_new/origami.png" alt="Origami" loading="lazy" decoding="async"></div>
+            <div class="ed-case__info">
+              <h2 class="ed-case__title">Origami</h2>
+              <p class="ed-case__desc">Web illustration, icon set, graphic design</p>
+            </div>
+          </article>
+          <article class="ed-case" data-project="bafood">
+            <div class="ed-case__media"><div class="placeholder"></div><img class="ed-case__cover" src="Covers_new/bafood.png" alt="Ba food" loading="lazy" decoding="async"></div>
+            <div class="ed-case__info">
+              <h2 class="ed-case__title">Ba food</h2>
+              <p class="ed-case__desc">Brand identity, packaging, graphic design</p>
+            </div>
+          </article>
+                  <article class="ed-case" data-project="magic-clay">
+            <div class="ed-case__media"><div class="placeholder"></div><img class="ed-case__cover" src="Covers_new/magic clay.png" alt="Magic clay" loading="lazy" decoding="async"></div>
+            <div class="ed-case__info">
+              <h2 class="ed-case__title">Magic clay</h2>
+              <p class="ed-case__desc">Packaging, illustration, graphic design</p>
+            </div>
+          </article>
+</div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer__divider"></div>
+        <div class="footer__grid">
+          <span class="footer__copy">Kate Nykytiuk &copy;</span>
+          <div class="footer__col footer__col--assets">
+            <span class="footer__label">Assets</span>
+            <div class="footer__list">
+              <!-- TODO: swap in the real resume link once provided -->
+              <a href="#" class="footer__link nav__link">Resume</a>
+            </div>
+          </div>
+          <div class="footer__col footer__col--hello">
+            <span class="footer__label">Say hello</span>
+            <div class="footer__list">
+              <a href="mailto:katya.nikityuk@gmail.com" class="footer__link nav__link">Email</a>
+              <a href="https://t.me/katyanikityuk" target="_blank" rel="noopener" class="footer__link nav__link">Telegram</a>
+              <a href="https://www.instagram.com/kaniko.illustration/" target="_blank" rel="noopener" class="footer__link nav__link">Instagram</a>
+              <a href="https://www.linkedin.com/in/katya-nikityuk-97291622a/" target="_blank" rel="noopener" class="footer__link nav__link">LinkedIn</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+
+  <!-- ===== PROJECT: La farine bakery ===== -->
+  <div id="project-la-farine" class="page-view" hidden>
+    <section class="proj-hero">
+      <div class="container">
+        <div class="proj-hero__body proj-hero__body--case">
+          <h1 class="proj-hero__title">La farine bakery</h1>
+
+          <div class="proj-hero__aside">
+            <div class="proj-hero__meta">
+              <div class="proj-hero__meta-col">
+                <span class="proj-hero__meta-label">Industry</span>
+                <p>Bakery</p>
+              </div>
+              <div class="proj-hero__meta-col">
+                <span class="proj-hero__meta-label">Services</span>
+                <p>Logo design, Brand identity, Graphic design</p>
+              </div>
+            </div>
+
+            <p class="proj-hero__lead">Brand identity for a Ukrainian bakery making authentic French pastries. The founders wanted a design that reflects their family roots and focus on high-quality, local ingredients. To show this, I mixed the cozy feel of a traditional bakery with a clean, modern look using delicate line art. The logo is a wheat-clover symbol representing abundance, paired with a warm, natural palette of wheat, terracotta, and charcoal. The result is an elegant and simple design system that works perfectly everywhere, from pastry boxes to social media.</p>
+          </div>
+        </div>
+
+        <div class="proj-hero__cover">
+          <img src="projects/laFARINE/1.png" alt="La farine bakery &mdash; cover">
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 2 + 3 — pair ===== -->
+    <section class="proj-body">
+      <div class="container">
+        <div class="proj-image-pair">
+          <div class="proj-image-pair__item"><img loading="lazy" decoding="async" src="projects/laFARINE/2.png" alt="La farine bakery"></div>
+          <div class="proj-image-pair__item"><img loading="lazy" decoding="async" src="projects/laFARINE/3.png" alt="La farine bakery"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 4 — full-width ===== -->
+    <section class="proj-body">
+      <div class="container">
+        <div class="proj-mosaic">
+          <div class="proj-mosaic__item proj-mosaic__item--12">
+            <img loading="lazy" decoding="async" src="projects/laFARINE/4.png" alt="La farine bakery">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 5 + 6 — pair ===== -->
+    <section class="proj-body">
+      <div class="container">
+        <div class="proj-image-pair">
+          <div class="proj-image-pair__item"><img loading="lazy" decoding="async" src="projects/laFARINE/5.png" alt="La farine bakery"></div>
+          <div class="proj-image-pair__item"><img loading="lazy" decoding="async" src="projects/laFARINE/6.png" alt="La farine bakery"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 7.1–7.6 — auto-cycling GIF ===== -->
+    <section class="proj-body">
+      <div class="container">
+        <div class="proj-imgcycle" data-imgcycle='["projects/laFARINE/7.1.png","projects/laFARINE/7.2.png","projects/laFARINE/7.3.png","projects/laFARINE/7.4.png","projects/laFARINE/7.5.png","projects/laFARINE/7.6.png"]' data-imgcycle-step="700">
+          <img loading="lazy" decoding="async" src="projects/laFARINE/7.1.png" alt="La farine bakery">
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 8 + 9 — pair ===== -->
+    <section class="proj-body">
+      <div class="container">
+        <div class="proj-image-pair">
+          <div class="proj-image-pair__item"><img loading="lazy" decoding="async" src="projects/laFARINE/8.png" alt="La farine bakery"></div>
+          <div class="proj-image-pair__item"><img loading="lazy" decoding="async" src="projects/laFARINE/9.png" alt="La farine bakery"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 10 — full-width ===== -->
+    <section class="proj-body">
+      <div class="container">
+        <div class="proj-mosaic">
+          <div class="proj-mosaic__item proj-mosaic__item--12">
+            <img loading="lazy" decoding="async" src="projects/laFARINE/10.png" alt="La farine bakery">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 11 + 12 — pair ===== -->
+    <section class="proj-body">
+      <div class="container">
+        <div class="proj-image-pair">
+          <div class="proj-image-pair__item"><img loading="lazy" decoding="async" src="projects/laFARINE/11.png" alt="La farine bakery"></div>
+          <div class="proj-image-pair__item"><img loading="lazy" decoding="async" src="projects/laFARINE/12.png" alt="La farine bakery"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 13 + 14 — pair ===== -->
+    <section class="proj-body">
+      <div class="container">
+        <div class="proj-image-pair">
+          <div class="proj-image-pair__item"><img loading="lazy" decoding="async" src="projects/laFARINE/13.png" alt="La farine bakery"></div>
+          <div class="proj-image-pair__item"><img loading="lazy" decoding="async" src="projects/laFARINE/14.png" alt="La farine bakery"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 15 — full-width ===== -->
+    <section class="proj-body">
+      <div class="container">
+        <div class="proj-mosaic">
+          <div class="proj-mosaic__item proj-mosaic__item--12">
+            <img loading="lazy" decoding="async" src="projects/laFARINE/15.png" alt="La farine bakery">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 16 + 17 — pair ===== -->
+    <section class="proj-body">
+      <div class="container">
+        <div class="proj-image-pair">
+          <div class="proj-image-pair__item"><img loading="lazy" decoding="async" src="projects/laFARINE/16.png" alt="La farine bakery"></div>
+          <div class="proj-image-pair__item"><img loading="lazy" decoding="async" src="projects/laFARINE/17.png" alt="La farine bakery"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 18 + 19 — pair ===== -->
+    <section class="proj-body">
+      <div class="container">
+        <div class="proj-image-pair">
+          <div class="proj-image-pair__item"><img loading="lazy" decoding="async" src="projects/laFARINE/18.png" alt="La farine bakery"></div>
+          <div class="proj-image-pair__item"><img loading="lazy" decoding="async" src="projects/laFARINE/19.png" alt="La farine bakery"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 20 — full-width ===== -->
+    <section class="proj-body">
+      <div class="container">
+        <div class="proj-mosaic">
+          <div class="proj-mosaic__item proj-mosaic__item--12">
+            <img loading="lazy" decoding="async" src="projects/laFARINE/20.png" alt="La farine bakery">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 21.1–21.3 — auto-cycling GIF ===== -->
+    <section class="proj-body">
+      <div class="container">
+        <div class="proj-imgcycle" data-imgcycle='["projects/laFARINE/21.1.png","projects/laFARINE/21.2.png","projects/laFARINE/21.3.png"]' data-imgcycle-step="650">
+          <img loading="lazy" decoding="async" src="projects/laFARINE/21.1.png" alt="La farine bakery">
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 22 — full-width ===== -->
+    <section class="proj-body">
+      <div class="container">
+        <div class="proj-mosaic">
+          <div class="proj-mosaic__item proj-mosaic__item--12">
+            <img loading="lazy" decoding="async" src="projects/laFARINE/22.png" alt="La farine bakery">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 23 — full-width ===== -->
+    <section class="proj-body">
+      <div class="container">
+        <div class="proj-mosaic">
+          <div class="proj-mosaic__item proj-mosaic__item--12">
+            <img loading="lazy" decoding="async" src="projects/laFARINE/23.png" alt="La farine bakery">
+          </div>
+        </div>
+      </div>
+    </section>
+
+                <section class="proj-other">
+      <div class="container">
+        <div class="proj-other__header">
+          <h2 class="proj-other__heading">Things I&rsquo;ve made</h2>
+          <div class="proj-other__nav">
+            <button class="proj-other__arrow proj-other__arrow--prev" aria-label="Previous">&larr;</button>
+            <button class="proj-other__arrow proj-other__arrow--next" aria-label="Next">&rarr;</button>
+          </div>
+        </div>
+        <div class="proj-other__grid">
+          <article class="ed-case" data-project="dovidka">
+            <div class="ed-case__media"><div class="placeholder"></div><img class="ed-case__cover" src="Covers_new/dovidka.info.png" alt="Dovidka info" loading="lazy" decoding="async"></div>
+            <div class="ed-case__info">
+              <h2 class="ed-case__title">Dovidka info</h2>
+              <p class="ed-case__desc">Illustration, graphic design, motion</p>
+            </div>
+          </article>
+          <article class="ed-case" data-project="nda">
+            <div class="ed-case__media"><div class="placeholder"></div><img class="ed-case__cover" src="Covers_new/Web 3.png" alt="Web 3 project" loading="lazy" decoding="async"></div>
+            <div class="ed-case__info">
+              <h2 class="ed-case__title">Web 3 project</h2>
+              <p class="ed-case__desc">Illustration, animation, social media</p>
+            </div>
+          </article>
+          <article class="ed-case" data-project="origami">
+            <div class="ed-case__media"><div class="placeholder"></div><img class="ed-case__cover" src="Covers_new/origami.png" alt="Origami" loading="lazy" decoding="async"></div>
+            <div class="ed-case__info">
+              <h2 class="ed-case__title">Origami</h2>
+              <p class="ed-case__desc">Web illustration, icon set, graphic design</p>
+            </div>
+          </article>
+          <article class="ed-case" data-project="bafood">
+            <div class="ed-case__media"><div class="placeholder"></div><img class="ed-case__cover" src="Covers_new/bafood.png" alt="Ba food" loading="lazy" decoding="async"></div>
+            <div class="ed-case__info">
+              <h2 class="ed-case__title">Ba food</h2>
+              <p class="ed-case__desc">Brand identity, packaging, graphic design</p>
+            </div>
+          </article>
+                  <article class="ed-case" data-project="magic-clay">
+            <div class="ed-case__media"><div class="placeholder"></div><img class="ed-case__cover" src="Covers_new/magic clay.png" alt="Magic clay" loading="lazy" decoding="async"></div>
+            <div class="ed-case__info">
+              <h2 class="ed-case__title">Magic clay</h2>
+              <p class="ed-case__desc">Packaging, illustration, graphic design</p>
+            </div>
+          </article>
+</div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer__divider"></div>
+        <div class="footer__grid">
+          <span class="footer__copy">Kate Nykytiuk &copy;</span>
+          <div class="footer__col footer__col--assets">
+            <span class="footer__label">Assets</span>
+            <div class="footer__list">
+              <!-- TODO: swap in the real resume link once provided -->
+              <a href="#" class="footer__link nav__link">Resume</a>
+            </div>
+          </div>
+          <div class="footer__col footer__col--hello">
+            <span class="footer__label">Say hello</span>
+            <div class="footer__list">
+              <a href="mailto:katya.nikityuk@gmail.com" class="footer__link nav__link">Email</a>
+              <a href="https://t.me/katyanikityuk" target="_blank" rel="noopener" class="footer__link nav__link">Telegram</a>
+              <a href="https://www.instagram.com/kaniko.illustration/" target="_blank" rel="noopener" class="footer__link nav__link">Instagram</a>
+              <a href="https://www.linkedin.com/in/katya-nikityuk-97291622a/" target="_blank" rel="noopener" class="footer__link nav__link">LinkedIn</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+
+
+  <!-- ===== PROJECT: Origami ===== -->
+  <div id="project-origami" class="page-view" hidden>
+    <section class="proj-hero">
+      <div class="container">
+        <div class="proj-hero__body proj-hero__body--case">
+          <h1 class="proj-hero__title">Origami</h1>
+
+          <div class="proj-hero__aside">
+            <div class="proj-hero__meta">
+              <div class="proj-hero__meta-col">
+                <span class="proj-hero__meta-label">Industry</span>
+                <p>Marketing tech</p>
+              </div>
+              <div class="proj-hero__meta-col">
+                <span class="proj-hero__meta-label">Services</span>
+                <p>Illustration, Iconography, Graphic design</p>
+              </div>
+            </div>
+
+            <p class="proj-hero__lead">A US-based tech company focused on marketing analytics. My task was to build a custom illustration system from scratch, including icons, web visuals, and promo graphics. To match their name, I designed everything around an origami concept. By playing with geometry, folds, and paper textures, I created a visual language that feels lightweight, tech-forward, and approachable. The final illustrations do a great job of explaining complex marketing tools in a simple, engaging way across all their digital platforms.</p>
+          </div>
+        </div>
+
+        <div class="proj-hero__cover">
+          <img src="projects/origami/1.png" alt="Origami &mdash; cover">
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== WHALE HERO — full-width ===== -->
+    <section class="proj-body">
+      <div class="container">
+        <div class="proj-mosaic">
+          <div class="proj-mosaic__item proj-mosaic__item--12">
+            <img loading="lazy" decoding="async" src="projects/origami/кит.png" alt="Origami &mdash; whale hero section">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 3 — full-width ===== -->
+    <section class="proj-body">
+      <div class="container">
+        <div class="proj-mosaic">
+          <div class="proj-mosaic__item proj-mosaic__item--12">
+            <img loading="lazy" decoding="async" src="projects/origami/3.png" alt="Origami &mdash; Popular DAO formats">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 2 — full-width ===== -->
+    <section class="proj-body">
+      <div class="container">
+        <div class="proj-mosaic">
+          <div class="proj-mosaic__item proj-mosaic__item--12">
+            <img loading="lazy" decoding="async" src="projects/origami/2.png" alt="Origami &mdash; Launch and grow your DAO">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 5 + 6 — icon pair ===== -->
+    <section class="proj-body">
+      <div class="container">
+        <div class="proj-image-pair">
+          <div class="proj-image-pair__item">
+            <img loading="lazy" decoding="async" src="projects/origami/5.png" alt="Origami &mdash; briefcase icon">
+          </div>
+          <div class="proj-image-pair__item">
+            <img loading="lazy" decoding="async" src="projects/origami/6.png" alt="Origami &mdash; safe icon">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 7 + 8 — icon pair ===== -->
+    <section class="proj-body">
+      <div class="container">
+        <div class="proj-image-pair">
+          <div class="proj-image-pair__item">
+            <img loading="lazy" decoding="async" src="projects/origami/7.png" alt="Origami &mdash; sphere icon">
+          </div>
+          <div class="proj-image-pair__item">
+            <img loading="lazy" decoding="async" src="projects/origami/8.png" alt="Origami &mdash; shield icon">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 9 — full-width ===== -->
+    <section class="proj-body">
+      <div class="container">
+        <div class="proj-mosaic">
+          <div class="proj-mosaic__item proj-mosaic__item--12">
+            <img loading="lazy" decoding="async" src="projects/origami/9.png" alt="Origami &mdash; whale illustration">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 4 — full-width (moved to end) ===== -->
+    <section class="proj-body">
+      <div class="container">
+        <div class="proj-mosaic">
+          <div class="proj-mosaic__item proj-mosaic__item--12">
+            <img loading="lazy" decoding="async" src="projects/origami/4.png" alt="Origami &mdash; fish icon set">
+          </div>
+        </div>
+      </div>
+    </section>
+
+                <section class="proj-other">
+      <div class="container">
+        <div class="proj-other__header">
+          <h2 class="proj-other__heading">Things I&rsquo;ve made</h2>
+          <div class="proj-other__nav">
+            <button class="proj-other__arrow proj-other__arrow--prev" aria-label="Previous">&larr;</button>
+            <button class="proj-other__arrow proj-other__arrow--next" aria-label="Next">&rarr;</button>
+          </div>
+        </div>
+        <div class="proj-other__grid">
+          <article class="ed-case" data-project="dovidka">
+            <div class="ed-case__media"><div class="placeholder"></div><img class="ed-case__cover" src="Covers_new/dovidka.info.png" alt="Dovidka info" loading="lazy" decoding="async"></div>
+            <div class="ed-case__info">
+              <h2 class="ed-case__title">Dovidka info</h2>
+              <p class="ed-case__desc">Illustration, graphic design, motion</p>
+            </div>
+          </article>
+          <article class="ed-case" data-project="nda">
+            <div class="ed-case__media"><div class="placeholder"></div><img class="ed-case__cover" src="Covers_new/Web 3.png" alt="Web 3 project" loading="lazy" decoding="async"></div>
+            <div class="ed-case__info">
+              <h2 class="ed-case__title">Web 3 project</h2>
+              <p class="ed-case__desc">Illustration, animation, social media</p>
+            </div>
+          </article>
+          <article class="ed-case" data-project="la-farine">
+            <div class="ed-case__media"><div class="placeholder"></div><img class="ed-case__cover" src="Covers_new/la farine bakery.png" alt="La farine bakery" loading="lazy" decoding="async"></div>
+            <div class="ed-case__info">
+              <h2 class="ed-case__title">La farine bakery</h2>
+              <p class="ed-case__desc">Logo, brand identity, packaging</p>
+            </div>
+          </article>
+          <article class="ed-case" data-project="bafood">
+            <div class="ed-case__media"><div class="placeholder"></div><img class="ed-case__cover" src="Covers_new/bafood.png" alt="Ba food" loading="lazy" decoding="async"></div>
+            <div class="ed-case__info">
+              <h2 class="ed-case__title">Ba food</h2>
+              <p class="ed-case__desc">Brand identity, packaging, graphic design</p>
+            </div>
+          </article>
+                  <article class="ed-case" data-project="magic-clay">
+            <div class="ed-case__media"><div class="placeholder"></div><img class="ed-case__cover" src="Covers_new/magic clay.png" alt="Magic clay" loading="lazy" decoding="async"></div>
+            <div class="ed-case__info">
+              <h2 class="ed-case__title">Magic clay</h2>
+              <p class="ed-case__desc">Packaging, illustration, graphic design</p>
+            </div>
+          </article>
+</div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer__divider"></div>
+        <div class="footer__grid">
+          <span class="footer__copy">Kate Nykytiuk &copy;</span>
+          <div class="footer__col footer__col--assets">
+            <span class="footer__label">Assets</span>
+            <div class="footer__list">
+              <!-- TODO: swap in the real resume link once provided -->
+              <a href="#" class="footer__link nav__link">Resume</a>
+            </div>
+          </div>
+          <div class="footer__col footer__col--hello">
+            <span class="footer__label">Say hello</span>
+            <div class="footer__list">
+              <a href="mailto:katya.nikityuk@gmail.com" class="footer__link nav__link">Email</a>
+              <a href="https://t.me/katyanikityuk" target="_blank" rel="noopener" class="footer__link nav__link">Telegram</a>
+              <a href="https://www.instagram.com/kaniko.illustration/" target="_blank" rel="noopener" class="footer__link nav__link">Instagram</a>
+              <a href="https://www.linkedin.com/in/katya-nikityuk-97291622a/" target="_blank" rel="noopener" class="footer__link nav__link">LinkedIn</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+
+
+
+  <!-- ===== PROJECT: BA FOOD ===== -->
+  <div id="project-bafood" class="page-view" hidden>
+    <section class="proj-hero">
+      <div class="container">
+        <div class="proj-hero__body proj-hero__body--case">
+          <h1 class="proj-hero__title">Ba food</h1>
+
+          <div class="proj-hero__aside">
+            <div class="proj-hero__meta">
+              <div class="proj-hero__meta-col">
+                <span class="proj-hero__meta-label">Industry</span>
+                <p>Food delivery</p>
+              </div>
+              <div class="proj-hero__meta-col">
+                <span class="proj-hero__meta-label">Services</span>
+                <p>Brand identity, Packaging, Illustration, Graphic design</p>
+              </div>
+            </div>
+
+            <p class="proj-hero__lead">A quick delivery service for comforting, home-cooked food with Ukrainian roots. Bafood is all about the cozy feeling of childhood meals and family traditions. The goal was to refresh their outdated look and create a simpler design system that puts the food first. I updated the logo, softened the harsh color contrasts, and built a modern visual identity using vibrant colors and dynamic patterns. The result is a lighter, more approachable brand that feels like home—simple, accessible, and full of warmth.</p>
+          </div>
+        </div>
+
+        <div class="proj-hero__cover">
+          <img src="projects/bafood/1.png" alt="Ba food &mdash; cover">
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 2 — full-width ===== -->
+    <section class="proj-body">
+      <div class="container">
+        <div class="proj-mosaic">
+          <div class="proj-mosaic__item proj-mosaic__item--12">
+            <img loading="lazy" decoding="async" src="projects/bafood/2.png" alt="Ba food">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 3 + 4 — pair ===== -->
+    <section class="proj-body">
+      <div class="container">
+        <div class="proj-image-pair">
+          <div class="proj-image-pair__item"><img loading="lazy" decoding="async" src="projects/bafood/3.png" alt="Ba food"></div>
+          <div class="proj-image-pair__item"><img loading="lazy" decoding="async" src="projects/bafood/4.png" alt="Ba food"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 5 — full-width ===== -->
+    <section class="proj-body">
+      <div class="container">
+        <div class="proj-mosaic">
+          <div class="proj-mosaic__item proj-mosaic__item--12">
+            <img loading="lazy" decoding="async" src="projects/bafood/5.png" alt="Ba food">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 6 + 7 — pair ===== -->
+    <section class="proj-body">
+      <div class="container">
+        <div class="proj-image-pair">
+          <div class="proj-image-pair__item"><img loading="lazy" decoding="async" src="projects/bafood/6.png" alt="Ba food"></div>
+          <div class="proj-image-pair__item"><img loading="lazy" decoding="async" src="projects/bafood/7.png" alt="Ba food"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 8.1–8.6 — click-through image ===== -->
+    <section class="proj-body">
+      <div class="container">
+        <div class="proj-mosaic">
+          <div class="proj-mosaic__item proj-mosaic__item--12 proj-imgcycle" data-imgcycle='["projects/bafood/8.1.png","projects/bafood/8.2.png","projects/bafood/8.3.png","projects/bafood/8.4.png","projects/bafood/8.5.png"]'>
+            <img loading="lazy" decoding="async" src="projects/bafood/8.1.png" alt="Ba food">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 9 + 10 — pair ===== -->
+    <section class="proj-body">
+      <div class="container">
+        <div class="proj-image-pair">
+          <div class="proj-image-pair__item"><img loading="lazy" decoding="async" src="projects/bafood/9.png" alt="Ba food"></div>
+          <div class="proj-image-pair__item"><img loading="lazy" decoding="async" src="projects/bafood/10.png" alt="Ba food"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 11 + 12 — pair ===== -->
+    <section class="proj-body">
+      <div class="container">
+        <div class="proj-image-pair">
+          <div class="proj-image-pair__item"><img loading="lazy" decoding="async" src="projects/bafood/11.png" alt="Ba food"></div>
+          <div class="proj-image-pair__item"><img loading="lazy" decoding="async" src="projects/bafood/12.png" alt="Ba food"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 13 — full-width ===== -->
+    <section class="proj-body">
+      <div class="container">
+        <div class="proj-mosaic">
+          <div class="proj-mosaic__item proj-mosaic__item--12">
+            <img loading="lazy" decoding="async" src="projects/bafood/13.png" alt="Ba food">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 14 + 15 — pair ===== -->
+    <section class="proj-body">
+      <div class="container">
+        <div class="proj-image-pair">
+          <div class="proj-image-pair__item"><img loading="lazy" decoding="async" src="projects/bafood/14.png" alt="Ba food"></div>
+          <div class="proj-image-pair__item"><img loading="lazy" decoding="async" src="projects/bafood/15.png" alt="Ba food"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 16 + 17 — pair ===== -->
+    <section class="proj-body">
+      <div class="container">
+        <div class="proj-image-pair">
+          <div class="proj-image-pair__item"><img loading="lazy" decoding="async" src="projects/bafood/16.png" alt="Ba food"></div>
+          <div class="proj-image-pair__item"><img loading="lazy" decoding="async" src="projects/bafood/17.png" alt="Ba food"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 18.1–18.4 — auto-cycling GIF ===== -->
+    <section class="proj-body">
+      <div class="container">
+        <div class="proj-imgcycle" data-imgcycle='["projects/bafood/18.1.png","projects/bafood/18.2.png","projects/bafood/18.3.png","projects/bafood/18.4.png"]' data-imgcycle-interval="2200">
+          <img loading="lazy" decoding="async" src="projects/bafood/18.1.png" alt="Ba food">
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 19 + 20 — pair ===== -->
+    <section class="proj-body">
+      <div class="container">
+        <div class="proj-image-pair">
+          <div class="proj-image-pair__item"><img loading="lazy" decoding="async" src="projects/bafood/19.png" alt="Ba food"></div>
+          <div class="proj-image-pair__item"><img loading="lazy" decoding="async" src="projects/bafood/20.png" alt="Ba food"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 21 + 22 — pair ===== -->
+    <section class="proj-body">
+      <div class="container">
+        <div class="proj-image-pair">
+          <div class="proj-image-pair__item"><img loading="lazy" decoding="async" src="projects/bafood/21.png" alt="Ba food"></div>
+          <div class="proj-image-pair__item"><img loading="lazy" decoding="async" src="projects/bafood/22.png" alt="Ba food"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 23 — full-width ===== -->
+    <section class="proj-body">
+      <div class="container">
+        <div class="proj-mosaic">
+          <div class="proj-mosaic__item proj-mosaic__item--12">
+            <img loading="lazy" decoding="async" src="projects/bafood/23.png" alt="Ba food">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 24 + 25 — pair ===== -->
+    <section class="proj-body">
+      <div class="container">
+        <div class="proj-image-pair">
+          <div class="proj-image-pair__item"><img loading="lazy" decoding="async" src="projects/bafood/24.png" alt="Ba food"></div>
+          <div class="proj-image-pair__item"><img loading="lazy" decoding="async" src="projects/bafood/25.png" alt="Ba food"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 33 — story cards marquee on orange ===== -->
+    <section class="proj-body">
+      <div class="proj-hscroll proj-hscroll--stories">
+        <div class="proj-hscroll__track">
+          <div class="proj-hscroll__slide proj-stories__card"><img loading="lazy" decoding="async" src="projects/bafood/33.1.png" alt="Order home-cook food delivery"></div>
+          <div class="proj-hscroll__slide proj-stories__card"><img loading="lazy" decoding="async" src="projects/bafood/33.2.png" alt="Pick your favorites"></div>
+          <div class="proj-hscroll__slide proj-stories__card"><img loading="lazy" decoding="async" src="projects/bafood/33.3.png" alt="Pay by Apple Pay, card or cash"></div>
+          <div class="proj-hscroll__slide proj-stories__card"><img loading="lazy" decoding="async" src="projects/bafood/33.4.png" alt="At your door in 30 min"></div>
+          <div class="proj-hscroll__slide proj-stories__card"><img loading="lazy" decoding="async" src="projects/bafood/33.5.png" alt="Track your order"></div>
+          <div class="proj-hscroll__slide proj-stories__card"><img loading="lazy" decoding="async" src="projects/bafood/33.6.png" alt="Enjoy your meal"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 26 + 27 — pair ===== -->
+    <section class="proj-body">
+      <div class="container">
+        <div class="proj-image-pair">
+          <div class="proj-image-pair__item"><img loading="lazy" decoding="async" src="projects/bafood/26.png" alt="Ba food"></div>
+          <div class="proj-image-pair__item"><img loading="lazy" decoding="async" src="projects/bafood/27.png" alt="Ba food"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 29 — full-width composite ===== -->
+    <section class="proj-body">
+      <div class="container">
+        <div class="proj-mosaic">
+          <div class="proj-mosaic__item proj-mosaic__item--12">
+            <img loading="lazy" decoding="async" src="projects/bafood/29.png" alt="Ba food">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 30 + 31 — pair ===== -->
+    <section class="proj-body">
+      <div class="container">
+        <div class="proj-image-pair">
+          <div class="proj-image-pair__item"><img loading="lazy" decoding="async" src="projects/bafood/30.png" alt="Ba food"></div>
+          <div class="proj-image-pair__item"><img loading="lazy" decoding="async" src="projects/bafood/31.png" alt="Ba food"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 32 — full-width ===== -->
+    <section class="proj-body">
+      <div class="container">
+        <div class="proj-mosaic">
+          <div class="proj-mosaic__item proj-mosaic__item--12">
+            <img loading="lazy" decoding="async" src="projects/bafood/32.png" alt="Ba food">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="proj-other">
+      <div class="container">
+        <div class="proj-other__header">
+          <h2 class="proj-other__heading">Things I&rsquo;ve made</h2>
+          <div class="proj-other__nav">
+            <button class="proj-other__arrow proj-other__arrow--prev" aria-label="Previous">&larr;</button>
+            <button class="proj-other__arrow proj-other__arrow--next" aria-label="Next">&rarr;</button>
+          </div>
+        </div>
+        <div class="proj-other__grid">
+          <article class="ed-case" data-project="dovidka">
+            <div class="ed-case__media"><div class="placeholder"></div><img class="ed-case__cover" src="Covers_new/dovidka.info.png" alt="Dovidka info" loading="lazy" decoding="async"></div>
+            <div class="ed-case__info">
+              <h2 class="ed-case__title">Dovidka info</h2>
+              <p class="ed-case__desc">Illustration, graphic design, motion</p>
+            </div>
+          </article>
+          <article class="ed-case" data-project="nda">
+            <div class="ed-case__media"><div class="placeholder"></div><img class="ed-case__cover" src="Covers_new/Web 3.png" alt="Web 3 project" loading="lazy" decoding="async"></div>
+            <div class="ed-case__info">
+              <h2 class="ed-case__title">Web 3 project</h2>
+              <p class="ed-case__desc">Illustration, animation, social media</p>
+            </div>
+          </article>
+          <article class="ed-case" data-project="la-farine">
+            <div class="ed-case__media"><div class="placeholder"></div><img class="ed-case__cover" src="Covers_new/la farine bakery.png" alt="La farine bakery" loading="lazy" decoding="async"></div>
+            <div class="ed-case__info">
+              <h2 class="ed-case__title">La farine bakery</h2>
+              <p class="ed-case__desc">Logo, brand identity, packaging</p>
+            </div>
+          </article>
+          <article class="ed-case" data-project="origami">
+            <div class="ed-case__media"><div class="placeholder"></div><img class="ed-case__cover" src="Covers_new/origami.png" alt="Origami" loading="lazy" decoding="async"></div>
+            <div class="ed-case__info">
+              <h2 class="ed-case__title">Origami</h2>
+              <p class="ed-case__desc">Web illustration, icon set, graphic design</p>
+            </div>
+          </article>
+                  <article class="ed-case" data-project="magic-clay">
+            <div class="ed-case__media"><div class="placeholder"></div><img class="ed-case__cover" src="Covers_new/magic clay.png" alt="Magic clay" loading="lazy" decoding="async"></div>
+            <div class="ed-case__info">
+              <h2 class="ed-case__title">Magic clay</h2>
+              <p class="ed-case__desc">Packaging, illustration, graphic design</p>
+            </div>
+          </article>
+</div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer__divider"></div>
+        <div class="footer__grid">
+          <span class="footer__copy">Kate Nykytiuk &copy;</span>
+          <div class="footer__col footer__col--assets">
+            <span class="footer__label">Assets</span>
+            <div class="footer__list">
+              <!-- TODO: swap in the real resume link once provided -->
+              <a href="#" class="footer__link nav__link">Resume</a>
+            </div>
+          </div>
+          <div class="footer__col footer__col--hello">
+            <span class="footer__label">Say hello</span>
+            <div class="footer__list">
+              <a href="mailto:katya.nikityuk@gmail.com" class="footer__link nav__link">Email</a>
+              <a href="https://t.me/katyanikityuk" target="_blank" rel="noopener" class="footer__link nav__link">Telegram</a>
+              <a href="https://www.instagram.com/kaniko.illustration/" target="_blank" rel="noopener" class="footer__link nav__link">Instagram</a>
+              <a href="https://www.linkedin.com/in/katya-nikityuk-97291622a/" target="_blank" rel="noopener" class="footer__link nav__link">LinkedIn</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+
+
+
+
+
+  <!-- ===================== MAGIC CLAY ===================== -->
+  <div id="project-magic-clay" class="page-view" hidden>
+    <section class="proj-hero">
+      <div class="container">
+        <div class="proj-hero__body proj-hero__body--case">
+          <h1 class="proj-hero__title">Magic clay</h1>
+
+          <div class="proj-hero__aside">
+            <div class="proj-hero__meta">
+              <div class="proj-hero__meta-col">
+                <span class="proj-hero__meta-label">Industry</span>
+                <p>Toys</p>
+              </div>
+              <div class="proj-hero__meta-col">
+                <span class="proj-hero__meta-label">Services</span>
+                <p>Packaging, Illustration, Graphic design</p>
+              </div>
+            </div>
+
+            <p class="proj-hero__lead">Magic Clay is all about sparking kids' imaginations. For this project, I got to design a whole cast of cute, friendly animal characters. The main challenge was making sure the figures weren't just adorable, but also super easy for little hands to build. After testing the assembly, I created several animal collections, designed the packaging, and illustrated clear step-by-step guides to make the whole crafting experience simple and magical.</p>
+          </div>
+        </div>
+
+        <div class="proj-hero__cover">
+          <img src="projects/magic clay_1/1.png" alt="Magic clay &mdash; cover">
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 2 — full-width ===== -->
+    <section class="proj-body">
+      <div class="container">
+        <div class="proj-mosaic">
+          <div class="proj-mosaic__item proj-mosaic__item--12">
+            <img loading="lazy" decoding="async" src="projects/magic clay_1/2.png" alt="Magic clay">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 3–13 — auto-looping slider ===== -->
+    <section class="proj-body">
+      <div class="proj-hscroll proj-hscroll--drag proj-hscroll--uniform">
+        <div class="proj-hscroll__track">
+          <div class="proj-hscroll__slide"><img loading="lazy" decoding="async" src="projects/magic clay_1/3.png" alt="Magic clay"></div>
+          <div class="proj-hscroll__slide"><img loading="lazy" decoding="async" src="projects/magic clay_1/4.png" alt="Magic clay"></div>
+          <div class="proj-hscroll__slide"><img loading="lazy" decoding="async" src="projects/magic clay_1/5.png" alt="Magic clay"></div>
+          <div class="proj-hscroll__slide"><img loading="lazy" decoding="async" src="projects/magic clay_1/6.png" alt="Magic clay"></div>
+          <div class="proj-hscroll__slide"><img loading="lazy" decoding="async" src="projects/magic clay_1/7.png" alt="Magic clay"></div>
+          <div class="proj-hscroll__slide"><img loading="lazy" decoding="async" src="projects/magic clay_1/8.png" alt="Magic clay"></div>
+          <div class="proj-hscroll__slide"><img loading="lazy" decoding="async" src="projects/magic clay_1/9.png" alt="Magic clay"></div>
+          <div class="proj-hscroll__slide"><img loading="lazy" decoding="async" src="projects/magic clay_1/10.png" alt="Magic clay"></div>
+          <div class="proj-hscroll__slide"><img loading="lazy" decoding="async" src="projects/magic clay_1/11.png" alt="Magic clay"></div>
+          <div class="proj-hscroll__slide"><img loading="lazy" decoding="async" src="projects/magic clay_1/12.png" alt="Magic clay"></div>
+          <div class="proj-hscroll__slide"><img loading="lazy" decoding="async" src="projects/magic clay_1/13.png" alt="Magic clay"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 18 — full-width ===== -->
+    <section class="proj-body">
+      <div class="container">
+        <div class="proj-mosaic">
+          <div class="proj-mosaic__item proj-mosaic__item--12">
+            <img loading="lazy" decoding="async" src="projects/magic clay_1/18.png" alt="Magic clay">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 19.1–19.5 + 20.1–20.3 — two auto-cycling GIFs ===== -->
+    <section class="proj-body">
+      <div class="container">
+        <div class="proj-image-pair">
+          <div class="proj-image-pair__item">
+            <div class="proj-imgcycle" data-imgcycle='["projects/magic clay_1/19.1.png","projects/magic clay_1/19.2.png","projects/magic clay_1/19.3.png","projects/magic clay_1/19.4.png","projects/magic clay_1/19.5.png"]' data-imgcycle-step="600">
+              <img loading="lazy" decoding="async" src="projects/magic clay_1/19.1.png" alt="Magic clay">
+            </div>
+          </div>
+          <div class="proj-image-pair__item">
+            <div class="proj-imgcycle" data-imgcycle='["projects/magic clay_1/20.1.png","projects/magic clay_1/20.2.png","projects/magic clay_1/20.3.png"]' data-imgcycle-step="600">
+              <img loading="lazy" decoding="async" src="projects/magic clay_1/20.1.png" alt="Magic clay">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 21 + 22 — pair ===== -->
+    <section class="proj-body">
+      <div class="container">
+        <div class="proj-image-pair">
+          <div class="proj-image-pair__item"><img loading="lazy" decoding="async" src="projects/magic clay_1/21.png" alt="Magic clay"></div>
+          <div class="proj-image-pair__item"><img loading="lazy" decoding="async" src="projects/magic clay_1/22.png" alt="Magic clay"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 23 — full-width ===== -->
+    <section class="proj-body">
+      <div class="container">
+        <div class="proj-mosaic">
+          <div class="proj-mosaic__item proj-mosaic__item--12">
+            <img loading="lazy" decoding="async" src="projects/magic clay_1/23.png" alt="Magic clay">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 24.1–24.6 + 25.1–25.4 — two auto-cycling GIFs ===== -->
+    <section class="proj-body">
+      <div class="container">
+        <div class="proj-image-pair">
+          <div class="proj-image-pair__item">
+            <div class="proj-imgcycle" data-imgcycle='["projects/magic clay_1/24.1.png","projects/magic clay_1/24.2.png","projects/magic clay_1/24.3.png","projects/magic clay_1/24.4.png","projects/magic clay_1/24.5.png","projects/magic clay_1/24.6.png"]' data-imgcycle-step="600">
+              <img loading="lazy" decoding="async" src="projects/magic clay_1/24.1.png" alt="Magic clay">
+            </div>
+          </div>
+          <div class="proj-image-pair__item">
+            <div class="proj-imgcycle" data-imgcycle='["projects/magic clay_1/25.1.png","projects/magic clay_1/25.2.png","projects/magic clay_1/25.3.png","projects/magic clay_1/25.4.png"]' data-imgcycle-step="600">
+              <img loading="lazy" decoding="async" src="projects/magic clay_1/25.1.png" alt="Magic clay">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 26 + 27 — pair ===== -->
+    <section class="proj-body">
+      <div class="container">
+        <div class="proj-image-pair">
+          <div class="proj-image-pair__item"><img loading="lazy" decoding="async" src="projects/magic clay_1/26.png" alt="Magic clay"></div>
+          <div class="proj-image-pair__item"><img loading="lazy" decoding="async" src="projects/magic clay_1/27.png" alt="Magic clay"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 28–39 — auto-looping slider ===== -->
+    <section class="proj-body">
+      <div class="proj-hscroll proj-hscroll--drag proj-hscroll--uniform">
+        <div class="proj-hscroll__track">
+          <div class="proj-hscroll__slide"><img loading="lazy" decoding="async" src="projects/magic clay_1/28.png" alt="Magic clay"></div>
+          <div class="proj-hscroll__slide"><img loading="lazy" decoding="async" src="projects/magic clay_1/29.png" alt="Magic clay"></div>
+          <div class="proj-hscroll__slide"><img loading="lazy" decoding="async" src="projects/magic clay_1/30.png" alt="Magic clay"></div>
+          <div class="proj-hscroll__slide"><img loading="lazy" decoding="async" src="projects/magic clay_1/31.png" alt="Magic clay"></div>
+          <div class="proj-hscroll__slide"><img loading="lazy" decoding="async" src="projects/magic clay_1/32.png" alt="Magic clay"></div>
+          <div class="proj-hscroll__slide"><img loading="lazy" decoding="async" src="projects/magic clay_1/33.png" alt="Magic clay"></div>
+          <div class="proj-hscroll__slide"><img loading="lazy" decoding="async" src="projects/magic clay_1/34.png" alt="Magic clay"></div>
+          <div class="proj-hscroll__slide"><img loading="lazy" decoding="async" src="projects/magic clay_1/35.png" alt="Magic clay"></div>
+          <div class="proj-hscroll__slide"><img loading="lazy" decoding="async" src="projects/magic clay_1/36.png" alt="Magic clay"></div>
+          <div class="proj-hscroll__slide"><img loading="lazy" decoding="async" src="projects/magic clay_1/37.png" alt="Magic clay"></div>
+          <div class="proj-hscroll__slide"><img loading="lazy" decoding="async" src="projects/magic clay_1/38.png" alt="Magic clay"></div>
+          <div class="proj-hscroll__slide"><img loading="lazy" decoding="async" src="projects/magic clay_1/39.png" alt="Magic clay"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 40.1–40.5 + 41.1–41.3 — two auto-cycling GIFs ===== -->
+    <section class="proj-body">
+      <div class="container">
+        <div class="proj-image-pair">
+          <div class="proj-image-pair__item">
+            <div class="proj-imgcycle" data-imgcycle='["projects/magic clay_1/40.1.png","projects/magic clay_1/40.2.png","projects/magic clay_1/40.3.png","projects/magic clay_1/40.4.png","projects/magic clay_1/40.5.png"]' data-imgcycle-step="600">
+              <img loading="lazy" decoding="async" src="projects/magic clay_1/40.1.png" alt="Magic clay">
+            </div>
+          </div>
+          <div class="proj-image-pair__item">
+            <div class="proj-imgcycle" data-imgcycle='["projects/magic clay_1/41.1.png","projects/magic clay_1/41.2.png","projects/magic clay_1/41.3.png"]' data-imgcycle-step="600">
+              <img loading="lazy" decoding="async" src="projects/magic clay_1/41.1.png" alt="Magic clay">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 42 + 43 — pair ===== -->
+    <section class="proj-body">
+      <div class="container">
+        <div class="proj-image-pair">
+          <div class="proj-image-pair__item"><img loading="lazy" decoding="async" src="projects/magic clay_1/42.png" alt="Magic clay"></div>
+          <div class="proj-image-pair__item"><img loading="lazy" decoding="async" src="projects/magic clay_1/43.png" alt="Magic clay"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 44 — full-width ===== -->
+    <section class="proj-body">
+      <div class="container">
+        <div class="proj-mosaic">
+          <div class="proj-mosaic__item proj-mosaic__item--12">
+            <img loading="lazy" decoding="async" src="projects/magic clay_1/44.png" alt="Magic clay">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 45 + 46 — pair ===== -->
+    <section class="proj-body">
+      <div class="container">
+        <div class="proj-image-pair">
+          <div class="proj-image-pair__item"><img loading="lazy" decoding="async" src="projects/magic clay_1/45.png" alt="Magic clay"></div>
+          <div class="proj-image-pair__item"><img loading="lazy" decoding="async" src="projects/magic clay_1/46.png" alt="Magic clay"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="proj-other">
+      <div class="container">
+        <div class="proj-other__header">
+          <h2 class="proj-other__heading">Things I&rsquo;ve made</h2>
+          <div class="proj-other__nav">
+            <button class="proj-other__arrow proj-other__arrow--prev" aria-label="Previous">&larr;</button>
+            <button class="proj-other__arrow proj-other__arrow--next" aria-label="Next">&rarr;</button>
+          </div>
+        </div>
+        <div class="proj-other__grid">
+          <article class="ed-case" data-project="dovidka">
+            <div class="ed-case__media"><div class="placeholder"></div><img class="ed-case__cover" src="Covers_new/dovidka.info.png" alt="Dovidka info" loading="lazy" decoding="async"></div>
+            <div class="ed-case__info">
+              <h2 class="ed-case__title">Dovidka info</h2>
+              <p class="ed-case__desc">Illustration, graphic design, motion</p>
+            </div>
+          </article>
+          <article class="ed-case" data-project="bafood">
+            <div class="ed-case__media"><div class="placeholder"></div><img class="ed-case__cover" src="Covers_new/bafood.png" alt="Ba food" loading="lazy" decoding="async"></div>
+            <div class="ed-case__info">
+              <h2 class="ed-case__title">Ba food</h2>
+              <p class="ed-case__desc">Brand identity, packaging, graphic design</p>
+            </div>
+          </article>
+          <article class="ed-case" data-project="la-farine">
+            <div class="ed-case__media"><div class="placeholder"></div><img class="ed-case__cover" src="Covers_new/la farine bakery.png" alt="La farine bakery" loading="lazy" decoding="async"></div>
+            <div class="ed-case__info">
+              <h2 class="ed-case__title">La farine bakery</h2>
+              <p class="ed-case__desc">Logo, brand identity, packaging</p>
+            </div>
+          </article>
+          <article class="ed-case" data-project="nda">
+            <div class="ed-case__media"><div class="placeholder"></div><img class="ed-case__cover" src="Covers_new/Web 3.png" alt="Web 3 project" loading="lazy" decoding="async"></div>
+            <div class="ed-case__info">
+              <h2 class="ed-case__title">Web 3 project</h2>
+              <p class="ed-case__desc">Illustration, animation, social media</p>
+            </div>
+          </article>
+          <article class="ed-case" data-project="origami">
+            <div class="ed-case__media"><div class="placeholder"></div><img class="ed-case__cover" src="Covers_new/origami.png" alt="Origami" loading="lazy" decoding="async"></div>
+            <div class="ed-case__info">
+              <h2 class="ed-case__title">Origami</h2>
+              <p class="ed-case__desc">Web illustration, icon set, graphic design</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer__divider"></div>
+        <div class="footer__grid">
+          <span class="footer__copy">Kate Nykytiuk &copy;</span>
+          <div class="footer__col footer__col--assets">
+            <span class="footer__label">Assets</span>
+            <div class="footer__list">
+              <!-- TODO: swap in the real resume link once provided -->
+              <a href="#" class="footer__link nav__link">Resume</a>
+            </div>
+          </div>
+          <div class="footer__col footer__col--hello">
+            <span class="footer__label">Say hello</span>
+            <div class="footer__list">
+              <a href="mailto:katya.nikityuk@gmail.com" class="footer__link nav__link">Email</a>
+              <a href="https://t.me/katyanikityuk" target="_blank" rel="noopener" class="footer__link nav__link">Telegram</a>
+              <a href="https://www.instagram.com/kaniko.illustration/" target="_blank" rel="noopener" class="footer__link nav__link">Instagram</a>
+              <a href="https://www.linkedin.com/in/katya-nikityuk-97291622a/" target="_blank" rel="noopener" class="footer__link nav__link">LinkedIn</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- ===================== HAND DRAW ===================== -->
+  <div id="project-handdraw" class="page-view" hidden>
+    <section class="proj-hero proj-hero--handdraw">
+      <div class="container">
+        <h1 class="proj-hero__title proj-hero__title--handdraw">My sketchbook is currently making its journey from analog to digital. It&rsquo;s a slow and loving process, but I want every line and texture to feel just right. Thank you so much for your patience and for stopping by!</h1>
+      </div>
+
+      <img class="proj-hero__handdraw-illo" src="assets/handdraw-tools.png" alt="Hand-drawn illustration of pencils, a brush and a bottle of ink">
+    </section>
+  </div>
+
+  <!-- ===================== MEDIA LIGHTBOX ===================== -->
+  <div class="lightbox" id="lightbox" tabindex="-1" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Media viewer">
+    <button class="lightbox__close" type="button" aria-label="Close">Close</button>
+    <div class="lightbox__stage"></div>
+  </div>
+
+  <!-- ===================== CONTACT OVERLAY ===================== -->
+  <div class="contact-overlay" id="contact-overlay" aria-hidden="true">
+    <div class="contact-overlay__header">
+      <a href="#" class="contact-overlay__logo" data-contact-close data-home>Kate Nykytiuk</a>
+      <button class="contact-overlay__close" data-contact-close aria-label="Close">Close</button>
+    </div>
+    <div class="contact-overlay__top">
+      <p class="contact-overlay__intro" hidden>Have a project in mind?<br><em>Let&rsquo;s talk.</em></p>
+      <div class="contact-overlay__contacts">
+        <a href="mailto:katya.nikityuk@gmail.com" class="contact-overlay__contact nav__link">Email</a>
+        <a href="https://t.me/katyanikityuk" target="_blank" rel="noopener" class="contact-overlay__contact nav__link">Telegram</a>
+        <a href="https://www.instagram.com/kaniko.illustration/" target="_blank" rel="noopener" class="contact-overlay__contact nav__link">Instagram</a>
+        <a href="https://www.linkedin.com/in/katya-nikityuk-97291622a/" target="_blank" rel="noopener" class="contact-overlay__contact nav__link">LinkedIn</a>
+      </div>
+    </div>
+    <img class="contact-overlay__illustration" src="assets/contact-illustration.png" alt="">
+  </div>
+
+  <canvas id="draw-layer" aria-hidden="true"></canvas>
+  <script src="js/main.js"></script>
+  <script src="js/draw.js"></script>
+</body>
+</html>
