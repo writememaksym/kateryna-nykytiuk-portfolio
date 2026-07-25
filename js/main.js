@@ -16,7 +16,6 @@ document.addEventListener('DOMContentLoaded', () => {
   initStickerScatter();
   initCollapsible();
   initImageSwap();
-  initImageCycle();
   initHeaderScroll();
   initFitHeroName();
 });
@@ -253,9 +252,14 @@ function initImageSwap() {
   });
 }
 
-/* --- Auto-cycling images (GIF-like) on .proj-imgcycle --- */
-function initImageCycle() {
-  document.querySelectorAll('.proj-imgcycle[data-imgcycle]').forEach(el => {
+/* --- Auto-cycling images (GIF-like) on .proj-imgcycle ---
+   Scoped to `root` so project pages only build (and start fetching) their
+   own cycle frames once the router actually shows that page, instead of
+   every project's frames loading up front for a page that's still hidden. */
+function initImageCycle(root = document) {
+  root.querySelectorAll('.proj-imgcycle[data-imgcycle]').forEach(el => {
+    if (el.dataset.cycleInit) return;
+    el.dataset.cycleInit = '1';
     let list;
     try { list = JSON.parse(el.dataset.imgcycle); } catch (e) { return; }
     if (!Array.isArray(list) || list.length < 2) return;
@@ -476,6 +480,7 @@ function initContactOverlay() {
 
   function open() {
     lastFocused = document.activeElement;
+    activateDeferredMedia(overlay);
     overlay.classList.add('is-open');
     overlay.setAttribute('aria-hidden', 'false');
     document.body.style.overflow = 'hidden';
@@ -629,6 +634,37 @@ function initLightbox() {
   });
 }
 
+/* --- Activate deferred media the first time a hidden view is shown ---
+   Project pages (and the contact overlay) are hidden siblings in the same
+   document, but a browser's preload scanner fetches <img src>/<source src>
+   the moment they appear in markup regardless of a `hidden`/`visibility:
+   hidden` ancestor or loading="lazy" — so their real paths are held in
+   data-src/data-poster until this runs, copied over exactly once per root. */
+function activateDeferredMedia(root) {
+  if (root.dataset.mediaActivated) return;
+  root.dataset.mediaActivated = '1';
+
+  root.querySelectorAll('img[data-src]').forEach(img => {
+    img.src = img.dataset.src;
+    delete img.dataset.src;
+  });
+
+  root.querySelectorAll('video[data-poster]').forEach(video => {
+    video.poster = video.dataset.poster;
+    delete video.dataset.poster;
+  });
+
+  const videosWithNewSources = new Set();
+  root.querySelectorAll('source[data-src]').forEach(source => {
+    source.src = source.dataset.src;
+    delete source.dataset.src;
+    if (source.parentElement) videosWithNewSources.add(source.parentElement);
+  });
+  videosWithNewSources.forEach(video => video.load());
+
+  initImageCycle(root);
+}
+
 /* --- SPA Page Router --- */
 function initPageRouter() {
   const mainPage = document.getElementById('page-main');
@@ -648,6 +684,7 @@ function initPageRouter() {
     if (target) {
       target.hidden = false;
       window.scrollTo({ top: 0, behavior: 'instant' });
+      activateDeferredMedia(target);
       // Re-run reveal for newly visible elements
       initScrollReveal();
     }
