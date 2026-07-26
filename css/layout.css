@@ -921,16 +921,14 @@ html.is-home .hero__name.reveal.is-visible {
   .nav__list {
     display: none;
     position: fixed;
-    top: var(--header-height-mobile);
-    left: 0;
-    right: 0;
-    bottom: 0;
+    inset: 0; /* covers the header's own area too (it's transparent — see .header's
+                 mix-blend-mode comment — so content behind it would otherwise show through) */
     flex-direction: column;
     align-items: flex-end; /* menu items, then contacts below, both flush right */
     gap: var(--space-20); /* 80px between the nav links and the contacts below */
     background: var(--color-bg);
-    padding: var(--space-8) var(--page-margin);
-    z-index: var(--z-overlay);
+    padding: calc(var(--header-height-mobile) + var(--space-8)) var(--page-margin) var(--space-8);
+    z-index: 90; /* below .header (var(--z-header): 100) so the logo/Close toggle stay visible on top */
   }
 
   .nav__list.open {
@@ -960,7 +958,8 @@ html.is-home .hero__name.reveal.is-visible {
   }
 
   .hero {
-    min-height: auto;
+    min-height: 100vh; /* matches desktop — the grid's 1fr row naturally pushes
+                           "Things I've made" / "2022—2026" down to the bottom */
     padding-top: calc(var(--header-height-mobile) + var(--space-3));
     padding-bottom: var(--space-4); /* matches desktop's 16px gap to the cases below */
   }
@@ -977,12 +976,14 @@ html.is-home .hero__name.reveal.is-visible {
 
 
   /* Keep .hero__socials and .hero__years sharing row 4 (as on desktop) —
-     both still fit side by side at mobile widths. The 120px margin-top on
-     each is sized for the desktop hero's tall 100vh spacer row; shrink it
-     here so the gap under the photo doesn't dwarf the rest of the page. */
+     both still fit side by side at mobile widths. With .hero back to a
+     full 100vh, anchor them to the bottom of that flexible row instead of
+     the top, so the extra height reads as intentional breathing room
+     above them rather than dead space below. */
   .hero__socials,
   .hero__years {
-    margin-top: var(--space-8);
+    align-self: end;
+    margin-top: 0;
   }
 
   .about__stats {
