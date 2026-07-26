@@ -66,12 +66,19 @@
   </header>
 
   <!-- Sibling of .header (not a descendant) so it isn't caught in the
-       header's mix-blend-mode: difference — a solid dropdown panel needs
+       header's mix-blend-mode: difference — a solid full-screen panel needs
        its own real background, not one blended against page content. -->
   <nav class="nav__list" aria-label="Mobile">
-    <a href="#" class="nav__link nav__link--active" data-home>Works</a>
-    <a href="#project/handdraw" class="nav__link" data-project="handdraw">Sketchbook</a>
-    <button class="nav__link nav__link--contact" data-contact-open>Contact</button>
+    <div class="nav__list-col">
+      <a href="#" class="nav__link nav__link--active" data-home>Works</a>
+      <a href="#project/handdraw" class="nav__link" data-project="handdraw">Sketchbook</a>
+    </div>
+    <div class="nav__list-col">
+      <a href="mailto:katya.nikityuk@gmail.com" class="nav__link">Email</a>
+      <a href="https://t.me/katyanikityuk" target="_blank" rel="noopener" class="nav__link">Telegram</a>
+      <a href="https://www.instagram.com/kaniko.illustration/" target="_blank" rel="noopener" class="nav__link">Instagram</a>
+      <a href="https://www.linkedin.com/in/katya-nikityuk-97291622a/" target="_blank" rel="noopener" class="nav__link">LinkedIn</a>
+    </div>
   </nav>
 
 

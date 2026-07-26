@@ -251,7 +251,7 @@
 @media (max-width: 600px) {
   .proj-hero:has(.proj-hero__body--case),
   .proj-hero--handdraw {
-    padding-top: calc(var(--header-height-mobile) + var(--space-16));
+    padding-top: calc(var(--header-height-mobile) + var(--space-8)); /* 32px gap below the fixed header */
   }
 }
 
@@ -276,6 +276,12 @@
   height: auto;
   display: block;
   border-radius: var(--radius-lg);
+}
+
+@media (max-width: 600px) {
+  .proj-hero__cover {
+    padding-top: var(--space-16); /* 64px description-to-image gap, down from desktop's 200px */
+  }
 }
 
 @media (max-width: 900px) {

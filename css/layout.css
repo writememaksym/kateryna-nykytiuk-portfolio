@@ -925,34 +925,33 @@ html.is-home .hero__name.reveal.is-visible {
   .nav__list {
     display: none;
     position: fixed;
-    top: calc(var(--header-height-mobile) + var(--space-3));
-    right: var(--page-margin);
-    flex-direction: column;
-    align-items: flex-end;
-    gap: var(--space-4);
+    top: var(--header-height-mobile);
+    left: 0;
+    right: 0;
+    bottom: 0;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: var(--space-8);
     background: var(--color-bg);
-    padding: var(--space-4) var(--space-5);
-    border-radius: var(--radius-lg);
-    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.12);
+    padding: var(--space-8) var(--page-margin);
     z-index: var(--z-overlay);
-    min-width: 160px;
   }
 
   .nav__list.open {
     display: flex;
   }
 
-  .nav__list .nav__link {
-    color: var(--color-text);
-    text-align: right;
+  .nav__list-col {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-4);
+    flex: 1;
   }
 
-  .nav__link--contact {
-    background: none;
-    border: none;
-    padding: 0;
-    cursor: pointer;
-    font-family: inherit;
+  .nav__list .nav__link {
+    color: var(--color-text);
+    text-align: left;
+    font-size: var(--text-xl);
   }
 
   .nav__cta {
@@ -979,9 +978,6 @@ html.is-home .hero__name.reveal.is-visible {
     justify-self: stretch;
   }
 
-  .hero__name {
-    margin-bottom: 40px;
-  }
 
   /* Keep .hero__socials and .hero__years sharing row 4 (as on desktop) —
      both still fit side by side at mobile widths. The 120px margin-top on

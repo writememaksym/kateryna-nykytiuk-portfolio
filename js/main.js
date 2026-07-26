@@ -363,12 +363,14 @@ function initNav() {
   toggle.addEventListener('click', () => {
     const isOpen = list.classList.toggle('open');
     toggle.setAttribute('aria-expanded', String(isOpen));
+    toggle.textContent = isOpen ? 'Close' : 'Menu';
   });
 
   list.querySelectorAll('.nav__link').forEach(link => {
     link.addEventListener('click', () => {
       list.classList.remove('open');
       toggle.setAttribute('aria-expanded', 'false');
+      toggle.textContent = 'Menu';
     });
   });
 }
