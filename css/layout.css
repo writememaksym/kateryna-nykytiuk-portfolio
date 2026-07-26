@@ -983,10 +983,13 @@ html.is-home .hero__name.reveal.is-visible {
     margin-bottom: 40px;
   }
 
-  .hero__socials {
-    grid-column: 1 / -1;
-    grid-row: auto;
-    align-self: auto;
+  /* Keep .hero__socials and .hero__years sharing row 4 (as on desktop) —
+     both still fit side by side at mobile widths. The 120px margin-top on
+     each is sized for the desktop hero's tall 100vh spacer row; shrink it
+     here so the gap under the photo doesn't dwarf the rest of the page. */
+  .hero__socials,
+  .hero__years {
+    margin-top: var(--space-8);
   }
 
   .about__stats {

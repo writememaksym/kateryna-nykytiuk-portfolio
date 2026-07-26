@@ -262,6 +262,7 @@
   .proj-hero__body--case .proj-hero__title,
   .proj-hero__body--case .proj-hero__aside {
     grid-column: 1;
+    grid-row: auto; /* both still had the desktop's grid-row: 1, so they overlapped */
   }
 }
 
