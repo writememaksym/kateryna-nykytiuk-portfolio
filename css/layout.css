@@ -126,8 +126,7 @@ html.is-home .header__logo {
 }
 
 .nav__list {
-  display: flex;
-  gap: var(--space-8);
+  display: none; /* only ever shown as the mobile dropdown, ≤600px */
 }
 
 .nav__link {
@@ -164,7 +163,8 @@ html.is-home .header__logo {
 
 /* White header text so mix-blend-mode: difference keeps it legible over any content */
 .header__logo,
-.header .nav__cta {
+.header .nav__cta,
+.header .nav__toggle {
   color: var(--color-white);
 }
 
@@ -174,23 +174,21 @@ html.is-home .header__logo {
   color: var(--color-white);
 }
 
-.header .nav__toggle span {
-  background-color: var(--color-white);
-}
-
 .nav__toggle {
   display: none;
-  width: 24px;
-  height: 18px;
-  flex-direction: column;
-  justify-content: space-between;
+  font-family: var(--font-heading);
+  font-size: 14px;
+  font-weight: var(--weight-semibold);
+  letter-spacing: var(--tracking-tight);
+  color: var(--color-text);
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
 }
 
-.nav__toggle span {
-  display: block;
-  height: 1.5px;
-  width: 100%;
-  background-color: var(--color-text);
+.nav__toggle:hover {
+  text-decoration: underline;
 }
 
 /* --- Hero --- */
@@ -927,21 +925,34 @@ html.is-home .hero__name.reveal.is-visible {
   .nav__list {
     display: none;
     position: fixed;
-    inset: 0;
-    background: var(--color-bg);
+    top: calc(var(--header-height-mobile) + var(--space-3));
+    right: var(--page-margin);
     flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    gap: var(--space-8);
+    align-items: flex-end;
+    gap: var(--space-4);
+    background: var(--color-bg);
+    padding: var(--space-4) var(--space-5);
+    border-radius: var(--radius-lg);
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.12);
     z-index: var(--z-overlay);
+    min-width: 160px;
   }
 
   .nav__list.open {
     display: flex;
   }
 
-  .nav__list.open .nav__link {
-    font-size: var(--text-2xl);
+  .nav__list .nav__link {
+    color: var(--color-text);
+    text-align: right;
+  }
+
+  .nav__link--contact {
+    background: none;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    font-family: inherit;
   }
 
   .nav__cta {
@@ -949,7 +960,7 @@ html.is-home .hero__name.reveal.is-visible {
   }
 
   .nav__toggle {
-    display: flex;
+    display: inline-block;
   }
 
   .hero {

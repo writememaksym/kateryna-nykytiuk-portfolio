@@ -60,12 +60,19 @@
       <nav class="nav">
         <button class="nav__cta" data-contact-open>Contact</button>
 
-        <button class="nav__toggle" aria-label="Menu" aria-expanded="false">
-          <span></span><span></span>
-        </button>
+        <button class="nav__toggle" aria-expanded="false">Menu</button>
       </nav>
     </div>
   </header>
+
+  <!-- Sibling of .header (not a descendant) so it isn't caught in the
+       header's mix-blend-mode: difference — a solid dropdown panel needs
+       its own real background, not one blended against page content. -->
+  <nav class="nav__list" aria-label="Mobile">
+    <a href="#" class="nav__link nav__link--active" data-home>Works</a>
+    <a href="#project/handdraw" class="nav__link" data-project="handdraw">Sketchbook</a>
+    <button class="nav__link nav__link--contact" data-contact-open>Contact</button>
+  </nav>
 
 
   <!-- ============================================================

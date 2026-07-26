@@ -69,7 +69,7 @@
   --text-7xl: 7.5rem;      /* 120px */
 
   /* Semantic type styles */
-  --type-display-size:    clamp(100px, 14vw, 220px);
+  --type-display-size:    clamp(40px, 14vw, 220px);
   --type-display-leading: 0.95;
   --type-display-tracking: -0.02em;
 
