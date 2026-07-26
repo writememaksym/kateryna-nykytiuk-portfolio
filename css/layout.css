@@ -966,7 +966,7 @@ html.is-home .hero__name.reveal.is-visible {
   .hero {
     min-height: auto;
     padding-top: calc(var(--header-height-mobile) + var(--space-3));
-    padding-bottom: var(--space-12);
+    padding-bottom: var(--space-4); /* matches desktop's 16px gap to the cases below */
   }
 
   .hero__title {
