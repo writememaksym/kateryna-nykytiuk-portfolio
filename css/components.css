@@ -449,6 +449,24 @@
   }
 }
 
+/* Mirrors .hero__socials/.hero__years (hidden on mobile, see css/layout.css)
+   so "Things I've made" still appears, just as the grid's own lead-in once
+   the hero's full-height screen is behind you, instead of inside the hero. */
+.work__intro-mobile {
+  display: none;
+}
+
+@media (max-width: 600px) {
+  .work__intro-mobile {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: var(--space-3);
+    font-size: 14px;
+    font-weight: var(--weight-semibold);
+    color: var(--color-text);
+  }
+}
+
 
 /* --- Project List Item (text-only, like NARRATIVE) --- */
 .project-list-item {

@@ -979,15 +979,13 @@ html.is-home .hero__name.reveal.is-visible {
   }
 
 
-  /* Keep .hero__socials and .hero__years sharing row 4 (as on desktop) —
-     both still fit side by side at mobile widths. With .hero back to a
-     full 100vh, anchor them to the bottom of that flexible row instead of
-     the top, so the extra height reads as intentional breathing room
-     above them rather than dead space below. */
+  /* Hidden so the mobile hero screen is only the name/subtitle/photo, full
+     height, with nothing from the next section peeking into view — shown
+     again as .work__intro-mobile (see css/components.css) right above the
+     grid instead. */
   .hero__socials,
   .hero__years {
-    align-self: end;
-    margin-top: 0;
+    display: none;
   }
 
   .about__stats {
