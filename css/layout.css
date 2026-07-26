@@ -881,21 +881,17 @@ html.is-home .hero__name.reveal.is-visible {
   }
 
   .footer__grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: 1fr 1fr;
     row-gap: var(--space-8);
   }
-  .footer__copy,
-  .footer__col--assets,
-  .footer__col--hello {
+  .footer__copy {
     grid-column: 1 / -1;
   }
-  .footer__col--hello {
-    justify-self: start;
-    align-items: flex-start;
-    text-align: left;
+  .footer__col--assets {
+    grid-column: 1;
   }
-  .footer__col--hello .footer__list {
-    align-items: flex-start;
+  .footer__col--hello {
+    grid-column: 2;
   }
 
   .project-detail {
@@ -929,9 +925,9 @@ html.is-home .hero__name.reveal.is-visible {
     left: 0;
     right: 0;
     bottom: 0;
-    flex-direction: row;
-    align-items: flex-start;
-    gap: var(--space-8);
+    flex-direction: column;
+    align-items: flex-end; /* menu items, then contacts below, both flush right */
+    gap: var(--space-20); /* 80px between the nav links and the contacts below */
     background: var(--color-bg);
     padding: var(--space-8) var(--page-margin);
     z-index: var(--z-overlay);
@@ -941,16 +937,17 @@ html.is-home .hero__name.reveal.is-visible {
     display: flex;
   }
 
-  .nav__list-col {
+  .nav__list-links,
+  .nav__list-contacts {
     display: flex;
     flex-direction: column;
+    align-items: flex-end;
     gap: var(--space-4);
-    flex: 1;
   }
 
   .nav__list .nav__link {
     color: var(--color-text);
-    text-align: left;
+    text-align: right;
     font-size: var(--text-xl);
   }
 

@@ -280,7 +280,7 @@
 
 @media (max-width: 600px) {
   .proj-hero__cover {
-    padding-top: var(--space-16); /* 64px description-to-image gap, down from desktop's 200px */
+    padding-top: var(--space-20); /* 80px description-to-image gap, down from desktop's 200px */
   }
 }
 
