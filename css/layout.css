@@ -958,8 +958,12 @@ html.is-home .hero__name.reveal.is-visible {
   }
 
   .hero {
-    min-height: 100vh; /* matches desktop — the grid's 1fr row naturally pushes
-                           "Things I've made" / "2022—2026" down to the bottom */
+    min-height: 100vh; /* matches desktop */
+    align-items: flex-end; /* the whole name/subtitle/photo/"made" block sits as
+                               one compact group at the bottom of the screen,
+                               instead of stretching .hero__inner full-height and
+                               leaving the gap stranded between the photo and
+                               "Things I've made" */
     padding-top: calc(var(--header-height-mobile) + var(--space-3));
     padding-bottom: var(--space-4); /* matches desktop's 16px gap to the cases below */
   }
