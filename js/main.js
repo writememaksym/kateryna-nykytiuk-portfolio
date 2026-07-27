@@ -34,10 +34,23 @@ function initFitHeroName() {
   if (!wrap || !text) return;
 
   const measureInkBounds = (str, font, letterSpacing) => {
+    // CanvasRenderingContext2D.letterSpacing isn't reliably supported in
+    // Safari — when it's missing, the negative tracking below got silently
+    // dropped from the measurement, so the ink bounds came out wider than
+    // the text actually renders and the fit scale undershot, leaving the
+    // name short of the full grid width in Safari specifically. Position
+    // each glyph by hand instead so the spacing is applied identically
+    // everywhere, independent of that API's support.
     const probe = document.createElement('canvas').getContext('2d');
     probe.font = font;
-    if ('letterSpacing' in probe) probe.letterSpacing = `${letterSpacing}px`;
-    const advanceWidth = probe.measureText(str).width;
+    const chars = [...str];
+    let x = 0;
+    const positions = chars.map((ch) => {
+      const pos = x;
+      x += probe.measureText(ch).width + letterSpacing;
+      return pos;
+    });
+    const advanceWidth = x - letterSpacing; // no trailing gap after the last glyph
 
     const fontSize = parseFloat(font);
     const padding = fontSize;
@@ -46,10 +59,9 @@ function initFitHeroName() {
     canvas.height = Math.ceil(fontSize * 2);
     const ctx = canvas.getContext('2d');
     ctx.font = font;
-    if ('letterSpacing' in ctx) ctx.letterSpacing = `${letterSpacing}px`;
     ctx.fillStyle = '#000';
     ctx.textBaseline = 'alphabetic';
-    ctx.fillText(str, padding, fontSize);
+    chars.forEach((ch, i) => ctx.fillText(ch, padding + positions[i], fontSize));
 
     const { data } = ctx.getImageData(0, 0, canvas.width, canvas.height);
     let minX = canvas.width, maxX = 0;
