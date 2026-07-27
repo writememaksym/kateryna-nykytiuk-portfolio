@@ -126,7 +126,7 @@ function initHeaderScroll() {
   const works = header.querySelector('.nav__center a[data-home]');
   const sketchbook = header.querySelector('.nav__center a[data-project="handdraw"]');
   const heroName = document.querySelector('.hero__name');
-  const MORPH_DISTANCE = 160; // px of scroll over which the morph completes
+  const MORPH_DISTANCE = 320; // px of scroll over which the morph completes
 
   function measure() {
     if (!logo || !works) return;
@@ -175,7 +175,12 @@ function initHeaderScroll() {
 
   let ticking = false;
   function applyProgress() {
-    const progress = Math.max(0, Math.min(1, window.scrollY / MORPH_DISTANCE));
+    const raw = Math.max(0, Math.min(1, window.scrollY / MORPH_DISTANCE));
+    // Ease the raw scroll ratio (ease-out cubic) instead of feeding it to
+    // the CSS calc()s 1:1 — a linear ratio makes the shrink/fade read as a
+    // mechanical snap, easing keeps it locked to the scroll gesture (per
+    // the note above) while making the motion itself feel gradual.
+    const progress = 1 - Math.pow(1 - raw, 3);
     root.style.setProperty('--scroll-progress', progress);
     ticking = false;
   }
