@@ -958,18 +958,12 @@ html.is-home .hero__name.reveal.is-visible {
   }
 
   .hero {
-    min-height: 100vh; /* fallback for browsers without dvh support */
-    min-height: 100dvh; /* tracks the actual visible viewport (address bar
-                            shown/hidden) instead of the static 100vh, which
-                            mobile browsers size to the viewport with browser
-                            chrome collapsed — with align-items: flex-end that
-                            oversized 100vh left dead space above the content
-                            since it never reached the real bottom of screen */
-    align-items: flex-end; /* the whole name/subtitle/photo/"made" block sits as
-                               one compact group at the bottom of the screen,
-                               instead of stretching .hero__inner full-height and
-                               leaving the gap stranded between the photo and
-                               "Things I've made" */
+    min-height: 0; /* height now comes from content + padding, not a forced
+                       viewport fill — the photo has a fixed aspect-ratio and
+                       the text doesn't grow with screen height, so 100vh/dvh
+                       left a device-dependent dead gap above the content on
+                       taller phones instead of a fixed, predictable one */
+    align-items: flex-end;
     padding-top: calc(var(--header-height-mobile) + var(--space-3));
     padding-bottom: 120px; /* matches .footer's gap to the last case, per request */
   }
@@ -985,10 +979,10 @@ html.is-home .hero__name.reveal.is-visible {
   }
 
 
-  /* Hidden so the mobile hero screen is only the name/subtitle/photo, full
-     height, with nothing from the next section peeking into view — shown
-     again as .work__intro-mobile (see css/components.css) right above the
-     grid instead. */
+  /* Hidden so the mobile hero screen is only the name/subtitle/photo, with
+     nothing from the next section peeking into view — shown again as
+     .work__intro-mobile (see css/components.css) right above the grid
+     instead. */
   .hero__socials,
   .hero__years {
     display: none;
