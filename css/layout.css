@@ -958,7 +958,13 @@ html.is-home .hero__name.reveal.is-visible {
   }
 
   .hero {
-    min-height: 100vh; /* matches desktop */
+    min-height: 100vh; /* fallback for browsers without dvh support */
+    min-height: 100dvh; /* tracks the actual visible viewport (address bar
+                            shown/hidden) instead of the static 100vh, which
+                            mobile browsers size to the viewport with browser
+                            chrome collapsed — with align-items: flex-end that
+                            oversized 100vh left dead space above the content
+                            since it never reached the real bottom of screen */
     align-items: flex-end; /* the whole name/subtitle/photo/"made" block sits as
                                one compact group at the bottom of the screen,
                                instead of stretching .hero__inner full-height and
