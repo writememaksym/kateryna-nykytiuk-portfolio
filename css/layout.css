@@ -965,7 +965,7 @@ html.is-home .hero__name.reveal.is-visible {
                                leaving the gap stranded between the photo and
                                "Things I've made" */
     padding-top: calc(var(--header-height-mobile) + var(--space-3));
-    padding-bottom: var(--space-4); /* matches desktop's 16px gap to the cases below */
+    padding-bottom: 120px; /* matches .footer's gap to the last case, per request */
   }
 
   .hero__title {
