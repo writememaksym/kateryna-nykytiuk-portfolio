@@ -342,11 +342,9 @@
   object-fit: cover; /* scale to fill the case width, cropping top/bottom so no grey shows */
 }
 
-/* Case hover animations disabled per request — may bring back later.
 .ed-case:hover .ed-case__media {
-  border-radius: 0;
+  border-radius: 24px;
 }
-*/
 
 /* Cursor-following hover preview that cycles project images.
    No fixed box — it shrink-wraps each image so landscape and portrait
